@@ -1,13 +1,5 @@
 [
     {
-        "id": "2057fcdf8fa4de9f",
-        "type": "tab",
-        "label": "Flow 1",
-        "disabled": false,
-        "info": "",
-        "env": []
-    },
-    {
         "id": "f6f2187d.f17ca8",
         "type": "tab",
         "label": "Flow 1",
@@ -29,6 +21,13 @@
         "disabled": false,
         "info": "",
         "env": []
+    },
+    {
+        "id": "flow_track_lights",
+        "type": "tab",
+        "label": "Track Light Control",
+        "disabled": false,
+        "info": ""
     },
     {
         "id": "97063c622631bc80",
@@ -422,6 +421,25 @@
         "allowInstall": true
     },
     {
+        "id": "14a0f702c926995d",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
         "id": "68118867b9150908",
         "type": "ui-page",
         "name": "Track Status",
@@ -642,25 +660,6 @@
         "groupType": "default"
     },
     {
-        "id": "14a0f702c926995d",
-        "type": "ui-theme",
-        "name": "Default Theme",
-        "colors": {
-            "surface": "#ffffff",
-            "primary": "#0094CE",
-            "bgPage": "#eeeeee",
-            "groupBg": "#ffffff",
-            "groupOutline": "#cccccc"
-        },
-        "sizes": {
-            "density": "default",
-            "pagePadding": "12px",
-            "groupGap": "12px",
-            "groupBorderRadius": "4px",
-            "widgetGap": "12px"
-        }
-    },
-    {
         "id": "eba5cff3f3e3c43d",
         "type": "ui-spacer",
         "group": "cd6f9b2a747825ea",
@@ -679,6 +678,37 @@
         "width": 1,
         "height": 1,
         "className": ""
+    },
+    {
+        "id": "3f9ceca0a32d42d8",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "10.50.1.3",
+        "port": 1883,
+        "clientid": "ESP8266_MDB_Station01",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "stadium/mdb/main_breaker",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
     },
     {
         "id": "3cc11d24.ff01a2",
@@ -3600,41 +3630,20 @@
         "wires": []
     },
     {
-        "id": "2903555b57eb210b",
-        "type": "mqtt in",
-        "z": "def83344762a1961",
-        "name": "",
-        "topic": "stadium/mdb/main_breaker",
-        "qos": "2",
-        "datatype": "auto-detect",
-        "broker": "7810b9474eab36c4",
-        "nl": false,
-        "rap": true,
-        "rh": 0,
-        "inputs": 0,
-        "x": 230,
-        "y": 260,
-        "wires": [
-            [
-                "69d9aa13cbb88fe5",
-                "9314c6383cd7f395"
-            ]
-        ]
-    },
-    {
         "id": "0bb0d598e1fe4c1a",
         "type": "debug",
         "z": "def83344762a1961",
         "name": "debug 1",
         "active": true,
         "tosidebar": true,
-        "console": false,
+        "console": true,
         "tostatus": false,
-        "complete": "false",
+        "complete": "payload",
+        "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 520,
-        "y": 120,
+        "x": 530,
+        "y": 80,
         "wires": []
     },
     {
@@ -3655,42 +3664,10 @@
         "wires": []
     },
     {
-        "id": "9314c6383cd7f395",
-        "type": "ui-led",
-        "z": "def83344762a1961",
-        "name": "1",
-        "group": "33aec0abb9a15e40",
-        "order": 1,
-        "width": 0,
-        "height": 0,
-        "label": "",
-        "labelPlacement": "left",
-        "labelAlignment": "left",
-        "states": [
-            {
-                "value": "false",
-                "valueType": "bool",
-                "color": "#ff0000"
-            },
-            {
-                "value": "true",
-                "valueType": "bool",
-                "color": "#00ff00"
-            }
-        ],
-        "allowColorForValueInMessage": false,
-        "shape": "circle",
-        "showBorder": true,
-        "showGlow": true,
-        "x": 510,
-        "y": 320,
-        "wires": []
-    },
-    {
-        "id": "03d8ca7dccc88ade",
+        "id": "eedc08ed9774bd3d",
         "type": "aedes broker",
         "z": "def83344762a1961",
-        "name": "",
+        "name": "BRIC-MQTT-Server",
         "mqtt_port": 1883,
         "mqtt_ws_bind": "port",
         "mqtt_ws_port": "",
@@ -3706,12 +3683,302 @@
         "persist_to_file": false,
         "usetls": false,
         "x": 210,
-        "y": 140,
+        "y": 120,
         "wires": [
             [
                 "0bb0d598e1fe4c1a"
             ],
             []
         ]
+    },
+    {
+        "id": "045f363a9a246344",
+        "type": "mqtt in",
+        "z": "def83344762a1961",
+        "name": "",
+        "topic": "stadium/mdb/main_breaker",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "3f9ceca0a32d42d8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 230,
+        "y": 240,
+        "wires": [
+            [
+                "69d9aa13cbb88fe5",
+                "bc6516d78f414a82"
+            ]
+        ]
+    },
+    {
+        "id": "bc6516d78f414a82",
+        "type": "ui-text",
+        "z": "def83344762a1961",
+        "group": "33aec0abb9a15e40",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "D5",
+        "label": "D5",
+        "format": "{{msg.payload}}",
+        "layout": "row-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 510,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "ui_switch_ch1",
+        "type": "ui-switch",
+        "z": "flow_track_lights",
+        "name": "",
+        "label": "🔦 ไฟสนาม - ช่อง 1",
+        "group": "33aec0abb9a15e40",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "str",
+        "className": "",
+        "layout": "",
+        "clickableArea": "switch",
+        "onvalue": "",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "x": 160,
+        "y": 140,
+        "wires": [
+            [
+                "mqtt_out_node",
+                "lock_ch1"
+            ]
+        ]
+    },
+    {
+        "id": "lock_ch1",
+        "type": "change",
+        "z": "flow_track_lights",
+        "name": "ล็อกปุ่มชั่วคราว",
+        "rules": [
+            {
+                "t": "set",
+                "p": "ui_control.disabled",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 180,
+        "wires": [
+            [
+                "ui_switch_ch1",
+                "delay_60s_ch1"
+            ]
+        ]
+    },
+    {
+        "id": "delay_60s_ch1",
+        "type": "delay",
+        "z": "flow_track_lights",
+        "name": "หน่วงเวลา 1 นาที",
+        "pauseType": "delay",
+        "timeout": "1",
+        "timeoutUnits": "min",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "outputs": 1,
+        "x": 590,
+        "y": 180,
+        "wires": [
+            [
+                "unlock_ch1"
+            ]
+        ]
+    },
+    {
+        "id": "unlock_ch1",
+        "type": "change",
+        "z": "flow_track_lights",
+        "name": "ปลดล็อกปุ่ม",
+        "rules": [
+            {
+                "t": "set",
+                "p": "ui_control.disabled",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 790,
+        "y": 180,
+        "wires": [
+            [
+                "ui_switch_ch1"
+            ]
+        ]
+    },
+    {
+        "id": "ui_switch_ch2",
+        "type": "ui-switch",
+        "z": "flow_track_lights",
+        "name": "",
+        "label": "🔦 ไฟสนาม - ช่อง 2",
+        "group": "33aec0abb9a15e40",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": false,
+        "topic": "topic",
+        "topicType": "str",
+        "className": "",
+        "layout": "",
+        "clickableArea": "switch",
+        "onvalue": "",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "x": 160,
+        "y": 280,
+        "wires": [
+            [
+                "mqtt_out_node",
+                "lock_ch2"
+            ]
+        ]
+    },
+    {
+        "id": "lock_ch2",
+        "type": "change",
+        "z": "flow_track_lights",
+        "name": "ล็อกปุ่มชั่วคราว",
+        "rules": [
+            {
+                "t": "set",
+                "p": "ui_control.disabled",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 320,
+        "wires": [
+            [
+                "ui_switch_ch2",
+                "delay_60s_ch2"
+            ]
+        ]
+    },
+    {
+        "id": "delay_60s_ch2",
+        "type": "delay",
+        "z": "flow_track_lights",
+        "name": "หน่วงเวลา 1 นาที",
+        "pauseType": "delay",
+        "timeout": "1",
+        "timeoutUnits": "min",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "outputs": 1,
+        "x": 590,
+        "y": 320,
+        "wires": [
+            [
+                "unlock_ch2"
+            ]
+        ]
+    },
+    {
+        "id": "unlock_ch2",
+        "type": "change",
+        "z": "flow_track_lights",
+        "name": "ปลดล็อกปุ่ม",
+        "rules": [
+            {
+                "t": "set",
+                "p": "ui_control.disabled",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 790,
+        "y": 320,
+        "wires": [
+            [
+                "ui_switch_ch2"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_node",
+        "type": "mqtt out",
+        "z": "flow_track_lights",
+        "name": "ยิงคำสั่งออกไป Mosquitto",
+        "topic": "stadium/track/light/cmd",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "",
+        "x": 450,
+        "y": 80,
+        "wires": []
     }
 ]
