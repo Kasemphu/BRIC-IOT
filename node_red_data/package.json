@@ -1,0 +1,14 @@
+{
+    "name": "node-red-project",
+    "description": "A Node-RED Project",
+    "version": "0.0.1",
+    "private": true,
+    "dependencies": {
+        "@flowfuse/node-red-dashboard": "~1.30.2",
+        "@flowfuse/node-red-dashboard-2-ui-led": "~1.1.0",
+        "@wexgaard/node-red-dashboard-2-ui-compass": "~1.0.0",
+        "node-red-contrib-aedes": "~1.2.0",
+        "node-red-contrib-modbus": "~5.45.2",
+        "node-red-contrib-s7": "~3.1.3"
+    }
+}

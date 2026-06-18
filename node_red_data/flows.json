@@ -1,0 +1,3717 @@
+[
+    {
+        "id": "2057fcdf8fa4de9f",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f6f2187d.f17ca8",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "8e9e8e2c30ace78f",
+        "type": "tab",
+        "label": "Flow 2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "def83344762a1961",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "97063c622631bc80",
+        "type": "group",
+        "z": "f6f2187d.f17ca8",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "73bddbeef5f9c77d",
+            "28a73f43ca4db9fe",
+            "b8879e8f1e465681",
+            "506c5e61beb49b58",
+            "e95029a8c87caf4e"
+        ],
+        "x": 54,
+        "y": 19,
+        "w": 832,
+        "h": 242
+    },
+    {
+        "id": "9a1c0528bcf9c2dd",
+        "type": "group",
+        "z": "f6f2187d.f17ca8",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "dcb8e582ef99407b",
+            "3f09a2684950615a",
+            "3708834919d20ac1",
+            "0db528917a6bb67a",
+            "b45a7e109f6ae0da"
+        ],
+        "x": 54,
+        "y": 299,
+        "w": 852,
+        "h": 242
+    },
+    {
+        "id": "a89a9a8895d85225",
+        "type": "group",
+        "z": "f6f2187d.f17ca8",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "0d4d993657b3b4f3",
+            "1b84712670d75c93",
+            "f1069a9536431afd",
+            "aa175f25b2f445d5",
+            "6c7b22fc79653120"
+        ],
+        "x": 54,
+        "y": 979,
+        "w": 812,
+        "h": 242
+    },
+    {
+        "id": "85f9bdeb4b34452f",
+        "type": "group",
+        "z": "f6f2187d.f17ca8",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "f88d851cb7c4e71f",
+            "9adaa40290c84350",
+            "8e03ab8d675ad87b",
+            "2b25f878815a81b9",
+            "f81d201e7d802ed2"
+        ],
+        "x": 54,
+        "y": 1259,
+        "w": 812,
+        "h": 242
+    },
+    {
+        "id": "ea5bdadb409e5bb3",
+        "type": "group",
+        "z": "f6f2187d.f17ca8",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "4cadf0e192547231",
+            "c02298d1261cadb0",
+            "853ca1766ac9a48f",
+            "50f66eb73dccc988",
+            "cca35d3673320764"
+        ],
+        "x": 54,
+        "y": 1539,
+        "w": 812,
+        "h": 242
+    },
+    {
+        "id": "7810b9474eab36c4",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "10.50.1.3",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "524c229cee1af312",
+        "type": "s7 endpoint",
+        "transport": "iso-on-tcp",
+        "address": "10.50.1.205",
+        "port": "102",
+        "rack": "0",
+        "slot": "2",
+        "localtsaphi": "01",
+        "localtsaplo": "00",
+        "remotetsaphi": "01",
+        "remotetsaplo": "00",
+        "connmode": "rack-slot",
+        "adapter": "",
+        "busaddr": "2",
+        "cycletime": "1000",
+        "timeout": "2000",
+        "name": "",
+        "vartable": [
+            {
+                "addr": "DB10,X0.0",
+                "name": "DB10,X0.0"
+            },
+            {
+                "addr": "DB10,INT2",
+                "name": "System_Status"
+            },
+            {
+                "addr": "DB10,X44.2",
+                "name": "Monitorwall_Block"
+            },
+            {
+                "addr": "DB13,X0.0",
+                "name": "Videoset_01"
+            },
+            {
+                "addr": "DB13,X0.1",
+                "name": "Videoset_02"
+            },
+            {
+                "addr": "DB13,X0.2",
+                "name": "Videoset_03"
+            },
+            {
+                "addr": "DB13,X0.3",
+                "name": "Videoset_04"
+            },
+            {
+                "addr": "Q0.0",
+                "name": "Monitorwall_1_4_Status"
+            },
+            {
+                "addr": "Q0.1",
+                "name": "Monitorwall_5_8_Status"
+            },
+            {
+                "addr": "Q0.2",
+                "name": "Monitorwall_9_12_Status"
+            },
+            {
+                "addr": "Q0.3",
+                "name": "Monitorwall_13_16_Status"
+            },
+            {
+                "addr": "Q1.1",
+                "name": "Siren System Pit Lane"
+            },
+            {
+                "addr": "I6.7",
+                "name": "Mode Monitorwall Screens 1-4"
+            },
+            {
+                "addr": "I7.0",
+                "name": "Mode Monitorwall Screens 5-8"
+            },
+            {
+                "addr": "I7.1",
+                "name": "Mode Monitorwall Screens 9-12"
+            },
+            {
+                "addr": "I7.2",
+                "name": "Mode Monitorwall Screens 13-16"
+            },
+            {
+                "addr": "I7.3",
+                "name": "Mode Monitorwall Screens 17-18"
+            },
+            {
+                "addr": "I12.0",
+                "name": "INPUT K1"
+            },
+            {
+                "addr": "I12.1",
+                "name": "INPUT K2"
+            },
+            {
+                "addr": "I12.2",
+                "name": "INPUT K3"
+            },
+            {
+                "addr": "I12.3",
+                "name": "INPUT K4"
+            },
+            {
+                "addr": "I12.4",
+                "name": "INPUT K5"
+            },
+            {
+                "addr": "I12.5",
+                "name": "INPUT K6"
+            },
+            {
+                "addr": "I12.6",
+                "name": "INPUT K7"
+            },
+            {
+                "addr": "I12.7",
+                "name": "INPUT K8"
+            },
+            {
+                "addr": "I13.0",
+                "name": "INPUT K9"
+            },
+            {
+                "addr": "I13.1",
+                "name": "INPUT K10"
+            },
+            {
+                "addr": "I13.2",
+                "name": "INPUT K11"
+            },
+            {
+                "addr": "I13.3",
+                "name": "INPUT K12"
+            },
+            {
+                "addr": "I13.4",
+                "name": "INPUT K13"
+            },
+            {
+                "addr": "I13.5",
+                "name": "INPUT K14"
+            },
+            {
+                "addr": "I13.6",
+                "name": "INPUT K15"
+            },
+            {
+                "addr": "I13.7",
+                "name": "INPUT K16"
+            },
+            {
+                "addr": "I14.0",
+                "name": "INPUT K17"
+            },
+            {
+                "addr": "I14.1",
+                "name": "INPUT K18"
+            },
+            {
+                "addr": "I14.2",
+                "name": "INPUT K19"
+            },
+            {
+                "addr": "I14.3",
+                "name": "INPUT K20"
+            },
+            {
+                "addr": "I14.4",
+                "name": "INPUT K21"
+            },
+            {
+                "addr": "I14.5",
+                "name": "INPUT K22"
+            },
+            {
+                "addr": "I14.6",
+                "name": "INPUT K23"
+            },
+            {
+                "addr": "Q0.3",
+                "name": "Monitorwall_17_18_Status"
+            }
+        ]
+    },
+    {
+        "id": "2f2797d68763d49d",
+        "type": "modbus-client",
+        "name": "PLCDBRERT03_01 (RT3)",
+        "clienttype": "tcp",
+        "bufferCommands": true,
+        "stateLogEnabled": false,
+        "queueLogEnabled": false,
+        "failureLogEnabled": true,
+        "tcpHost": "10.50.1.227",
+        "tcpPort": 502,
+        "tcpType": "DEFAULT",
+        "serialPort": "/dev/ttyUSB",
+        "serialType": "RTU-BUFFERD",
+        "serialBaudrate": 9600,
+        "serialDatabits": 8,
+        "serialStopbits": 1,
+        "serialParity": "none",
+        "serialConnectionDelay": 100,
+        "serialAsciiResponseStartDelimiter": "0x3A",
+        "unit_id": 1,
+        "commandDelay": 1,
+        "clientTimeout": 1000,
+        "reconnectOnTimeout": true,
+        "reconnectTimeout": 2000,
+        "parallelUnitIdsAllowed": true,
+        "showErrors": false,
+        "showWarnings": true,
+        "showLogs": true
+    },
+    {
+        "id": "c06d6c694a20478d",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "dashpage",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": true
+    },
+    {
+        "id": "68118867b9150908",
+        "type": "ui-page",
+        "name": "Track Status",
+        "ui": "c06d6c694a20478d",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "14a0f702c926995d",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "4936f93ee8ccad15",
+        "type": "ui-page",
+        "name": "RCM-DB10-01-11",
+        "ui": "c06d6c694a20478d",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "14a0f702c926995d",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "b921d473580e9795",
+        "type": "ui-page",
+        "name": "MQTT-TEST",
+        "ui": "c06d6c694a20478d",
+        "path": "/page3",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "14a0f702c926995d",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "6c70045d8b55ab82",
+        "type": "ui-group",
+        "name": "Track Status",
+        "page": "68118867b9150908",
+        "width": 12,
+        "height": "2",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a99b3ac5b08b33ac",
+        "type": "ui-group",
+        "name": "Monitorwall Screens Status",
+        "page": "4936f93ee8ccad15",
+        "width": "12",
+        "height": "2",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "88fc0f5b2d2586ec",
+        "type": "ui-group",
+        "name": "Wind Status",
+        "page": "68118867b9150908",
+        "width": "8",
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "884871fd57074904",
+        "type": "ui-group",
+        "name": "Video Set",
+        "page": "4936f93ee8ccad15",
+        "width": "8",
+        "height": 1,
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "070860d149ae17a4",
+        "type": "ui-group",
+        "name": "Siren System Pit Lane",
+        "page": "4936f93ee8ccad15",
+        "width": 12,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "cd6f9b2a747825ea",
+        "type": "ui-group",
+        "name": "Monitorwall Screens Mode",
+        "page": "4936f93ee8ccad15",
+        "width": 12,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "acd285f360881914",
+        "type": "ui-group",
+        "name": "INPUT K",
+        "page": "4936f93ee8ccad15",
+        "width": 12,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "33aec0abb9a15e40",
+        "type": "ui-group",
+        "name": "MQTT",
+        "page": "b921d473580e9795",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "14a0f702c926995d",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "eba5cff3f3e3c43d",
+        "type": "ui-spacer",
+        "group": "cd6f9b2a747825ea",
+        "name": "spacer",
+        "order": 1,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "eba5d1048c755dca",
+        "type": "ui-spacer",
+        "group": "cd6f9b2a747825ea",
+        "name": "spacer",
+        "order": 7,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "3cc11d24.ff01a2",
+        "type": "comment",
+        "z": "f6f2187d.f17ca8",
+        "name": "WARNING: please check you have started this container with a volume that is mounted to /data\\n otherwise any flow changes are lost when you redeploy or upgrade the container\\n (e.g. upgrade to a more recent node-red docker image).\\n  If you are using named volumes you can ignore this warning.\\n Double click or see info side panel to learn how to start Node-RED in Docker to save your work",
+        "info": "\nTo start docker with a bind mount volume (-v option), for example:\n\n```\ndocker run -it -p 1880:1880 -v /home/user/node_red_data:/data --name mynodered nodered/node-red\n```\n\nwhere `/home/user/node_red_data` is a directory on your host machine where you want to store your flows.\n\nIf you do not do this then you can experiment and redploy flows, but if you restart or upgrade the container the flows will be disconnected and lost. \n\nThey will still exist in a hidden data volume, which can be recovered using standard docker techniques, but that is much more complex than just starting with a named volume as described above.",
+        "x": 1850,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "3f09a2684950615a",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "9a1c0528bcf9c2dd",
+        "name": "Air_Temperature-debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 710,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "3708834919d20ac1",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "g": "9a1c0528bcf9c2dd",
+        "name": "Modbus_to_Float_Air",
+        "func": "// 1. ดึงข้อมูลดิบ (โหนด Modbus บางรุ่นจะส่งมาในรูป msg.payload หรือ msg.payload.data)\nvar rawData = msg.payload.data || msg.payload;\n\n// 2. ตรวจสอบว่ามีข้อมูลอาร์เรย์ส่งมาจริงและครบ 2 ตัวไหม\nif (Array.isArray(rawData) && rawData.length >= 2) {\n\n    // 3. สร้าง Buffer ขนาด 4 Bytes (32-bit)\n    var buf = Buffer.alloc(4);\n\n    // 4. เขียนข้อมูลลง Buffer (สำหรับ WAGO มักใช้การเรียงลำดับคำสลับกัน หรือ Byte สลับกัน)\n    // รอบแรกเราลองแบบมาตรฐานอุตสาหกรรม (Big-Endian) ดูก่อนครับ\n    buf.writeUInt16BE(rawData[1], 0);\n    buf.writeUInt16BE(rawData[0], 2);\n\n    // 5. แปลงร่างตัวเลขดิบให้เป็นทศนิยมมนุษย์\n    var floatVal = buf.readFloatBE(0);\n\n    // 6. ส่งค่าที่คำนวณได้ออกไปปัดเศษ 2 ตำแหน่ง\n    msg.payload = parseFloat(floatVal.toFixed(2));\n\n} else {\n    msg.payload = \"Data Structure Error\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 500,
+        "wires": [
+            [
+                "3f09a2684950615a",
+                "b45a7e109f6ae0da"
+            ]
+        ]
+    },
+    {
+        "id": "0db528917a6bb67a",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "9a1c0528bcf9c2dd",
+        "name": "Air_Temperature-debug-RAW",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 730,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "28a73f43ca4db9fe",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "97063c622631bc80",
+        "name": "Track_Humidity-to_Float",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 710,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "b8879e8f1e465681",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "g": "97063c622631bc80",
+        "name": "Modbus_to_Float",
+        "func": "// 1. ดึงข้อมูลดิบ (โหนด Modbus บางรุ่นจะส่งมาในรูป msg.payload หรือ msg.payload.data)\nvar rawData = msg.payload.data || msg.payload;\n\n// 2. ตรวจสอบว่ามีข้อมูลอาร์เรย์ส่งมาจริงและครบ 2 ตัวไหม\nif (Array.isArray(rawData) && rawData.length >= 2) {\n\n    // 3. สร้าง Buffer ขนาด 4 Bytes (32-bit)\n    var buf = Buffer.alloc(4);\n\n    // 4. เขียนข้อมูลลง Buffer (สำหรับ WAGO มักใช้การเรียงลำดับคำสลับกัน หรือ Byte สลับกัน)\n    // รอบแรกเราลองแบบมาตรฐานอุตสาหกรรม (Big-Endian) ดูก่อนครับ\n    buf.writeUInt16BE(rawData[1], 0);\n    buf.writeUInt16BE(rawData[0], 2);\n\n    // 5. แปลงร่างตัวเลขดิบให้เป็นทศนิยมมนุษย์\n    var floatVal = buf.readFloatBE(0);\n\n    // 6. ส่งค่าที่คำนวณได้ออกไปปัดเศษ 2 ตำแหน่ง\n    msg.payload = parseFloat(floatVal.toFixed(2));\n\n} else {\n    msg.payload = \"Data Structure Error\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 220,
+        "wires": [
+            [
+                "28a73f43ca4db9fe",
+                "e95029a8c87caf4e"
+            ]
+        ]
+    },
+    {
+        "id": "506c5e61beb49b58",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "97063c622631bc80",
+        "name": "Track_Humidity-debug-RAW",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "9a91d6c369d51ffd",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "name": "Wind Direction-debug-RAW",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "482da2ad8e0d5543",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Modbus_to_Float_Wind",
+        "func": "// 1. ดึงข้อมูลดิบ (โหนด Modbus บางรุ่นจะส่งมาในรูป msg.payload หรือ msg.payload.data)\nvar rawData = msg.payload.data || msg.payload;\n\n// 2. ตรวจสอบว่ามีข้อมูลอาร์เรย์ส่งมาจริงและครบ 2 ตัวไหม\nif (Array.isArray(rawData) && rawData.length >= 2) {\n\n    // 3. สร้าง Buffer ขนาด 4 Bytes (32-bit)\n    var buf = Buffer.alloc(4);\n\n    // 4. เขียนข้อมูลลง Buffer (สำหรับ WAGO มักใช้การเรียงลำดับคำสลับกัน หรือ Byte สลับกัน)\n    // รอบแรกเราลองแบบมาตรฐานอุตสาหกรรม (Big-Endian) ดูก่อนครับ\n    buf.writeUInt16BE(rawData[1], 0);\n    buf.writeUInt16BE(rawData[0], 2);\n\n    // 5. แปลงร่างตัวเลขดิบให้เป็นทศนิยมมนุษย์\n    var floatVal = buf.readFloatBE(0);\n\n    // 6. ส่งค่าที่คำนวณได้ออกไปปัดเศษ 2 ตำแหน่ง\n    msg.payload = parseFloat(floatVal.toFixed(2));\n\n} else {\n    msg.payload = \"Data Structure Error\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 940,
+        "wires": [
+            [
+                "3c2d7e6429274685"
+            ]
+        ]
+    },
+    {
+        "id": "9c3f0c9aaa5aad5a",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Modbus_to_Float_Wind Direction",
+        "func": "// 1. ดึงข้อมูลดิบอาร์เรย์คู่จากโหนด Modbus\nvar rawData = msg.payload.data || msg.payload;\n\nif (Array.isArray(rawData) && rawData.length >= 2) {\n    // 2. สร้าง Buffer และสลับคำข้อมูลตามสูตรเดิมของสนามช้างฯ\n    var buf = Buffer.alloc(4);\n    buf.writeUInt16BE(rawData[1], 0); // เอาคู่หลังมาไว้ข้างหน้า\n    buf.writeUInt16BE(rawData[0], 2); // เอาคู่แรกมาไว้ข้างหลัง\n\n    // 3. แปลงเป็นตัวเลขอองศาทศนิยม (Float 32-bit)\n    var degrees = buf.readFloatBE(0);\n\n    // ป้องกันกรณีคำนวณแล้วค่าไม่ใช่ตัวเลขปกติ\n    if (!isNaN(degrees)) {\n        // ทำการจำกัดทศนิยม 1 ตำแหน่ง และแปลงกลับเป็น Number เพื่อส่งให้โหนด Compass\n        msg.payload = parseFloat(degrees.toFixed(1));\n    } else {\n        msg.payload = 0; // ส่งเลข 0 ป้องกันเข็มทิศเอ๋อถ้าอ่านค่าไม่ได้\n    }\n} else {\n    msg.payload = 0;\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 740,
+        "wires": [
+            [
+                "d3d68fda2abe2166"
+            ]
+        ]
+    },
+    {
+        "id": "6f30997e87e0c652",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "name": "Wind Direction-debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 820,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "15bf84576c378d9e",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "name": "Modbus_to_Float_Wind Direction",
+        "func": "// 1. ดึงข้อมูลดิบอาร์เรย์คู่จากโหนด Modbus\nvar rawData = msg.payload.data || msg.payload;\n\nif (Array.isArray(rawData) && rawData.length >= 2) {\n    // 2. สร้าง Buffer และสลับคำข้อมูล (ตามสูตรของเดิมระบบสนามช้างฯ)\n    var buf = Buffer.alloc(4);\n    buf.writeUInt16BE(rawData[1], 0); // เอาตัวหลังมาไว้ข้างหน้า\n    buf.writeUInt16BE(rawData[0], 2); // เอาตัวแรกมาไว้ข้างหลัง\n\n    // 3. แปลงเป็นตัวเลขอองศาทศนิยม (0 - 360)\n    var degrees = buf.readFloatBE(0);\n\n    // ป้องกันกรณีคำนวณแล้วไม่ใช่ตัวเลขปกติ\n    if (!isNaN(degrees)) {\n        // 4. ตารางสูตรคำนวณเข็มทิศ 8 ทิศทางภาษาไทย\n        var directions = [\n            \"N\",\n            \"NE\",\n            \"E\",\n            \"SE\",\n            \"S\",\n            \"SW\",\n            \"W\",\n            \"NW\"\n        ];\n\n        // บีบองศาให้อยู่ในบล็อกทิศทาง 0-7\n        var index = Math.round(((degrees % 360) / 45)) % 8;\n\n        // 5. ส่งคำภาษาไทยพร้อมตัวเลขอองศาออกไปโชว์ที่หน้าจอ\n        msg.payload = directions[index] + \" (\" + degrees.toFixed(1) + \"°)\";\n    } else {\n        msg.payload = \"ค่าองศาไม่ถูกต้อง\";\n    }\n} else {\n    msg.payload = \"โครงสร้างข้อมูล Modbus ผิดพลาด\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 660,
+        "wires": [
+            [
+                "6f30997e87e0c652",
+                "65684b8c19a392f4"
+            ]
+        ]
+    },
+    {
+        "id": "1b84712670d75c93",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "a89a9a8895d85225",
+        "name": "Track_Temp-debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 690,
+        "y": 1100,
+        "wires": []
+    },
+    {
+        "id": "f1069a9536431afd",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "g": "a89a9a8895d85225",
+        "name": "Modbus_to_Float_Track_Temp",
+        "func": "// 1. ดึงข้อมูลดิบ (โหนด Modbus บางรุ่นจะส่งมาในรูป msg.payload หรือ msg.payload.data)\nvar rawData = msg.payload.data || msg.payload;\n\n// 2. ตรวจสอบว่ามีข้อมูลอาร์เรย์ส่งมาจริงและครบ 2 ตัวไหม\nif (Array.isArray(rawData) && rawData.length >= 2) {\n\n    // 3. สร้าง Buffer ขนาด 4 Bytes (32-bit)\n    var buf = Buffer.alloc(4);\n\n    // 4. เขียนข้อมูลลง Buffer (สำหรับ WAGO มักใช้การเรียงลำดับคำสลับกัน หรือ Byte สลับกัน)\n    // รอบแรกเราลองแบบมาตรฐานอุตสาหกรรม (Big-Endian) ดูก่อนครับ\n    buf.writeUInt16BE(rawData[1], 0);\n    buf.writeUInt16BE(rawData[0], 2);\n\n    // 5. แปลงร่างตัวเลขดิบให้เป็นทศนิยมมนุษย์\n    var floatVal = buf.readFloatBE(0);\n\n    // 6. ส่งค่าที่คำนวณได้ออกไปปัดเศษ 2 ตำแหน่ง\n    msg.payload = parseFloat(floatVal.toFixed(2));\n\n} else {\n    msg.payload = \"Data Structure Error\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 1180,
+        "wires": [
+            [
+                "1b84712670d75c93",
+                "6c7b22fc79653120"
+            ]
+        ]
+    },
+    {
+        "id": "aa175f25b2f445d5",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "a89a9a8895d85225",
+        "name": "Track_Temp-debug-RAW",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 710,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "9adaa40290c84350",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "85f9bdeb4b34452f",
+        "name": "Track_Temp-debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 690,
+        "y": 1380,
+        "wires": []
+    },
+    {
+        "id": "8e03ab8d675ad87b",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "g": "85f9bdeb4b34452f",
+        "name": "Modbus_to_Float_Weather_Pressure",
+        "func": "// 1. ดึงข้อมูลดิบ (โหนด Modbus บางรุ่นจะส่งมาในรูป msg.payload หรือ msg.payload.data)\nvar rawData = msg.payload.data || msg.payload;\n\n// 2. ตรวจสอบว่ามีข้อมูลอาร์เรย์ส่งมาจริงและครบ 2 ตัวไหม\nif (Array.isArray(rawData) && rawData.length >= 2) {\n\n    // 3. สร้าง Buffer ขนาด 4 Bytes (32-bit)\n    var buf = Buffer.alloc(4);\n\n    // 4. เขียนข้อมูลลง Buffer (สำหรับ WAGO มักใช้การเรียงลำดับคำสลับกัน หรือ Byte สลับกัน)\n    // รอบแรกเราลองแบบมาตรฐานอุตสาหกรรม (Big-Endian) ดูก่อนครับ\n    buf.writeUInt16BE(rawData[1], 0);\n    buf.writeUInt16BE(rawData[0], 2);\n\n    // 5. แปลงร่างตัวเลขดิบให้เป็นทศนิยมมนุษย์\n    var floatVal = buf.readFloatBE(0);\n\n    // 6. ส่งค่าที่คำนวณได้ออกไปปัดเศษ 2 ตำแหน่ง\n    msg.payload = parseFloat(floatVal.toFixed(2));\n\n} else {\n    msg.payload = \"Data Structure Error\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 1460,
+        "wires": [
+            [
+                "9adaa40290c84350",
+                "f81d201e7d802ed2"
+            ]
+        ]
+    },
+    {
+        "id": "2b25f878815a81b9",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "85f9bdeb4b34452f",
+        "name": "Track_Temp-debug-RAW",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 710,
+        "y": 1300,
+        "wires": []
+    },
+    {
+        "id": "c02298d1261cadb0",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "ea5bdadb409e5bb3",
+        "name": "Track_Temp-debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 690,
+        "y": 1660,
+        "wires": []
+    },
+    {
+        "id": "853ca1766ac9a48f",
+        "type": "function",
+        "z": "f6f2187d.f17ca8",
+        "g": "ea5bdadb409e5bb3",
+        "name": "Modbus_to_Float_Weather_Pressure",
+        "func": "// 1. ดึงข้อมูลดิบ (โหนด Modbus บางรุ่นจะส่งมาในรูป msg.payload หรือ msg.payload.data)\nvar rawData = msg.payload.data || msg.payload;\n\n// 2. ตรวจสอบว่ามีข้อมูลอาร์เรย์ส่งมาจริงและครบ 2 ตัวไหม\nif (Array.isArray(rawData) && rawData.length >= 2) {\n\n    // 3. สร้าง Buffer ขนาด 4 Bytes (32-bit)\n    var buf = Buffer.alloc(4);\n\n    // 4. เขียนข้อมูลลง Buffer (สำหรับ WAGO มักใช้การเรียงลำดับคำสลับกัน หรือ Byte สลับกัน)\n    // รอบแรกเราลองแบบมาตรฐานอุตสาหกรรม (Big-Endian) ดูก่อนครับ\n    buf.writeUInt16BE(rawData[1], 0);\n    buf.writeUInt16BE(rawData[0], 2);\n\n    // 5. แปลงร่างตัวเลขดิบให้เป็นทศนิยมมนุษย์\n    var floatVal = buf.readFloatBE(0);\n\n    // 6. ส่งค่าที่คำนวณได้ออกไปปัดเศษ 2 ตำแหน่ง\n    msg.payload = parseFloat(floatVal.toFixed(2));\n\n} else {\n    msg.payload = \"Data Structure Error\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 1740,
+        "wires": [
+            [
+                "c02298d1261cadb0",
+                "cca35d3673320764"
+            ]
+        ]
+    },
+    {
+        "id": "50f66eb73dccc988",
+        "type": "debug",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "g": "ea5bdadb409e5bb3",
+        "name": "Track_Temp-debug-RAW",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 710,
+        "y": 1580,
+        "wires": []
+    },
+    {
+        "id": "dcb8e582ef99407b",
+        "type": "modbus-read",
+        "z": "f6f2187d.f17ca8",
+        "g": "9a1c0528bcf9c2dd",
+        "name": "Air_Temperature",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "InputRegister",
+        "adr": "12288",
+        "quantity": "2",
+        "rate": "5",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "2f2797d68763d49d",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 180,
+        "y": 460,
+        "wires": [
+            [
+                "0db528917a6bb67a"
+            ],
+            [
+                "3708834919d20ac1"
+            ]
+        ]
+    },
+    {
+        "id": "73bddbeef5f9c77d",
+        "type": "modbus-read",
+        "z": "f6f2187d.f17ca8",
+        "g": "97063c622631bc80",
+        "name": "Track_Humidity",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "InputRegister",
+        "adr": "12296",
+        "quantity": "2",
+        "rate": "5",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "2f2797d68763d49d",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 180,
+        "y": 180,
+        "wires": [
+            [
+                "506c5e61beb49b58"
+            ],
+            [
+                "b8879e8f1e465681"
+            ]
+        ]
+    },
+    {
+        "id": "a1b8495662c582a3",
+        "type": "modbus-read",
+        "z": "f6f2187d.f17ca8",
+        "name": "Wind Direction",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "InputRegister",
+        "adr": "12292",
+        "quantity": "2",
+        "rate": "1",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "2f2797d68763d49d",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 180,
+        "y": 620,
+        "wires": [
+            [
+                "9a91d6c369d51ffd"
+            ],
+            [
+                "9c3f0c9aaa5aad5a",
+                "15bf84576c378d9e"
+            ]
+        ]
+    },
+    {
+        "id": "102b43645ab1d3ab",
+        "type": "modbus-read",
+        "z": "f6f2187d.f17ca8",
+        "name": "Weather_Wind_Speed",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "InputRegister",
+        "adr": "12294",
+        "quantity": "2",
+        "rate": "1",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "2f2797d68763d49d",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 200,
+        "y": 840,
+        "wires": [
+            [
+                "482da2ad8e0d5543"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "0d4d993657b3b4f3",
+        "type": "modbus-read",
+        "z": "f6f2187d.f17ca8",
+        "g": "a89a9a8895d85225",
+        "name": "Track_Temperature",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "InputRegister",
+        "adr": "12290Tra",
+        "quantity": "2",
+        "rate": "5",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "2f2797d68763d49d",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 190,
+        "y": 1140,
+        "wires": [
+            [
+                "aa175f25b2f445d5"
+            ],
+            [
+                "f1069a9536431afd"
+            ]
+        ]
+    },
+    {
+        "id": "f88d851cb7c4e71f",
+        "type": "modbus-read",
+        "z": "f6f2187d.f17ca8",
+        "g": "85f9bdeb4b34452f",
+        "name": "Weather_Pressure",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "InputRegister",
+        "adr": "12298",
+        "quantity": "2",
+        "rate": "5",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "2f2797d68763d49d",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 190,
+        "y": 1420,
+        "wires": [
+            [
+                "2b25f878815a81b9"
+            ],
+            [
+                "8e03ab8d675ad87b"
+            ]
+        ]
+    },
+    {
+        "id": "4cadf0e192547231",
+        "type": "modbus-read",
+        "z": "f6f2187d.f17ca8",
+        "g": "ea5bdadb409e5bb3",
+        "name": "Weather_LUX",
+        "topic": "",
+        "showStatusActivities": false,
+        "logIOActivities": false,
+        "showErrors": false,
+        "showWarnings": true,
+        "unitid": "",
+        "dataType": "InputRegister",
+        "adr": "12300",
+        "quantity": "2",
+        "rate": "5",
+        "rateUnit": "s",
+        "delayOnStart": false,
+        "enableDeformedMessages": false,
+        "startDelayTime": "",
+        "server": "2f2797d68763d49d",
+        "useIOFile": false,
+        "ioFile": "",
+        "useIOForPayload": false,
+        "emptyMsgOnFail": false,
+        "x": 170,
+        "y": 1700,
+        "wires": [
+            [
+                "50f66eb73dccc988"
+            ],
+            [
+                "853ca1766ac9a48f"
+            ]
+        ]
+    },
+    {
+        "id": "65684b8c19a392f4",
+        "type": "ui-text",
+        "z": "f6f2187d.f17ca8",
+        "d": true,
+        "group": "88fc0f5b2d2586ec",
+        "order": 3,
+        "width": 1,
+        "height": 1,
+        "name": "Wind Direction",
+        "label": "Direction",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 740,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "e95029a8c87caf4e",
+        "type": "ui-gauge",
+        "z": "f6f2187d.f17ca8",
+        "g": "97063c622631bc80",
+        "name": "Track Humidity",
+        "group": "6c70045d8b55ab82",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 2,
+        "height": null,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Relative Humidity",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "%RH",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "30",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "70",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "85",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 720,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b45a7e109f6ae0da",
+        "type": "ui-gauge",
+        "z": "f6f2187d.f17ca8",
+        "g": "9a1c0528bcf9c2dd",
+        "name": "Air_Temperature",
+        "group": "6c70045d8b55ab82",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 2,
+        "height": "",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Air Temperature",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "20",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "35",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "42",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": "5",
+        "max": "60",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 720,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3c2d7e6429274685",
+        "type": "ui-gauge",
+        "z": "f6f2187d.f17ca8",
+        "name": "Wind-Speed",
+        "group": "88fc0f5b2d2586ec",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 2,
+        "height": "",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Wind Speed",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "m/s",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 690,
+        "y": 940,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6c7b22fc79653120",
+        "type": "ui-gauge",
+        "z": "f6f2187d.f17ca8",
+        "g": "a89a9a8895d85225",
+        "name": "Track_Temp",
+        "group": "6c70045d8b55ab82",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 2,
+        "height": "",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Track Temperature",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "25",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "35",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "45",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "60",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 700,
+        "y": 1180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f81d201e7d802ed2",
+        "type": "ui-gauge",
+        "z": "f6f2187d.f17ca8",
+        "g": "85f9bdeb4b34452f",
+        "name": "Weather_Pressure",
+        "group": "6c70045d8b55ab82",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 2,
+        "height": "",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Barometer",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "hPa",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 720,
+        "y": 1460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cca35d3673320764",
+        "type": "ui-gauge",
+        "z": "f6f2187d.f17ca8",
+        "g": "ea5bdadb409e5bb3",
+        "name": "Ambient Brightness",
+        "group": "6c70045d8b55ab82",
+        "order": 5,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 2,
+        "height": "",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Brightness",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "Lux",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "35000",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "50000",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "50000",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 720,
+        "y": 1740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d3d68fda2abe2166",
+        "type": "ui-compass",
+        "z": "f6f2187d.f17ca8",
+        "group": "88fc0f5b2d2586ec",
+        "name": "Wind Direction",
+        "label": "Compass",
+        "order": 1,
+        "width": "10",
+        "height": "6",
+        "x": 720,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "f84af694dca99b31",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Monitorwall_1_4_Status",
+        "diff": true,
+        "name": "",
+        "x": 140,
+        "y": 900,
+        "wires": [
+            [
+                "6e754a7bc671d3cd"
+            ]
+        ]
+    },
+    {
+        "id": "b9c206f04421199c",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Monitorwall_5_8_Status",
+        "diff": true,
+        "name": "",
+        "x": 140,
+        "y": 960,
+        "wires": [
+            [
+                "0ec4f85818d96b7f"
+            ]
+        ]
+    },
+    {
+        "id": "524b91d1e8ab6ddb",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Monitorwall_9_12_Status",
+        "diff": true,
+        "name": "",
+        "x": 150,
+        "y": 1020,
+        "wires": [
+            [
+                "854cee8c6ca011ca"
+            ]
+        ]
+    },
+    {
+        "id": "e94c09de3b4be46e",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Monitorwall_13_16_Status",
+        "diff": true,
+        "name": "",
+        "x": 150,
+        "y": 1080,
+        "wires": [
+            [
+                "c33c491d0a259f86"
+            ]
+        ]
+    },
+    {
+        "id": "cac3d3bbc49196ca",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Siren System Pit Lane",
+        "diff": true,
+        "name": "",
+        "x": 140,
+        "y": 1260,
+        "wires": [
+            [
+                "ec00db22f607354b",
+                "dc90610647a05f20"
+            ]
+        ]
+    },
+    {
+        "id": "99913139a6353ca3",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Monitorwall_Block",
+        "diff": true,
+        "name": "",
+        "x": 130,
+        "y": 80,
+        "wires": [
+            [
+                "ad0f690aa1922cef"
+            ]
+        ]
+    },
+    {
+        "id": "80afedc7d0224c95",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Videoset_01",
+        "diff": true,
+        "name": "",
+        "x": 110,
+        "y": 200,
+        "wires": [
+            [
+                "a5e5498aa4f75043"
+            ]
+        ]
+    },
+    {
+        "id": "8b8251f15c3db52f",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Videoset_02",
+        "diff": true,
+        "name": "",
+        "x": 110,
+        "y": 260,
+        "wires": [
+            [
+                "1cac3a4f1b9d4041"
+            ]
+        ]
+    },
+    {
+        "id": "b5ae94a9d63aedf5",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Videoset_03",
+        "diff": true,
+        "name": "",
+        "x": 110,
+        "y": 320,
+        "wires": [
+            [
+                "3225521e8edb328a"
+            ]
+        ]
+    },
+    {
+        "id": "07cf5bb7a0f7d59a",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Videoset_04",
+        "diff": true,
+        "name": "",
+        "x": 110,
+        "y": 380,
+        "wires": [
+            [
+                "d656889f70ef7f78"
+            ]
+        ]
+    },
+    {
+        "id": "c4761d1ccac2cc4f",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Mode Monitorwall Screens 1-4",
+        "diff": true,
+        "name": "",
+        "x": 160,
+        "y": 540,
+        "wires": [
+            [
+                "a0321a3f7f3ac0c6"
+            ]
+        ]
+    },
+    {
+        "id": "dbffacfd37b6505a",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Mode Monitorwall Screens 5-8",
+        "diff": true,
+        "name": "",
+        "x": 160,
+        "y": 600,
+        "wires": [
+            [
+                "5928a8fde9453daf"
+            ]
+        ]
+    },
+    {
+        "id": "899b5dc33f1917c8",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Mode Monitorwall Screens 9-12",
+        "diff": true,
+        "name": "",
+        "x": 170,
+        "y": 660,
+        "wires": [
+            [
+                "97e9c98b9820eb67"
+            ]
+        ]
+    },
+    {
+        "id": "c316bdf1dbdf5b56",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Mode Monitorwall Screens 13-16",
+        "diff": true,
+        "name": "",
+        "x": 170,
+        "y": 720,
+        "wires": [
+            [
+                "858266b38da8e108"
+            ]
+        ]
+    },
+    {
+        "id": "928240afb996eef3",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K1",
+        "diff": true,
+        "name": "INPUT K1",
+        "x": 100,
+        "y": 1420,
+        "wires": [
+            [
+                "4ab10c16bb88c546"
+            ]
+        ]
+    },
+    {
+        "id": "bbc6d69f954ab522",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K2",
+        "diff": true,
+        "name": "INPUT K2",
+        "x": 100,
+        "y": 1480,
+        "wires": [
+            [
+                "b3d1e709033f5ab2"
+            ]
+        ]
+    },
+    {
+        "id": "1927bde0933145a9",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K3",
+        "diff": true,
+        "name": "INPUT K3",
+        "x": 100,
+        "y": 1540,
+        "wires": [
+            [
+                "3a136ee0e57434bb"
+            ]
+        ]
+    },
+    {
+        "id": "f099f65e7ae19215",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K4",
+        "diff": true,
+        "name": "INPUT K4",
+        "x": 100,
+        "y": 1600,
+        "wires": [
+            [
+                "f163f91a91f3d62d"
+            ]
+        ]
+    },
+    {
+        "id": "3393734ea704c045",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K5",
+        "diff": true,
+        "name": "INPUT K5",
+        "x": 100,
+        "y": 1660,
+        "wires": [
+            [
+                "e10df7f47fb42391"
+            ]
+        ]
+    },
+    {
+        "id": "49c5c241e8efca0b",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K6",
+        "diff": true,
+        "name": "INPUT K6",
+        "x": 100,
+        "y": 1720,
+        "wires": [
+            [
+                "d01a3281171edbec"
+            ]
+        ]
+    },
+    {
+        "id": "f4f58bd92e15cd22",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K7",
+        "diff": true,
+        "name": "INPUT K7",
+        "x": 100,
+        "y": 1780,
+        "wires": [
+            [
+                "3b6d3e1311bff77e"
+            ]
+        ]
+    },
+    {
+        "id": "4ff0761ef9a29654",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K8",
+        "diff": true,
+        "name": "INPUT K8",
+        "x": 100,
+        "y": 1840,
+        "wires": [
+            [
+                "1ef24705b187c393"
+            ]
+        ]
+    },
+    {
+        "id": "0aaa73cf87601e6d",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K9",
+        "diff": true,
+        "name": "INPUT K9",
+        "x": 100,
+        "y": 1900,
+        "wires": [
+            [
+                "edbddea7c52571a0"
+            ]
+        ]
+    },
+    {
+        "id": "f2711d9bf47f5d69",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K10",
+        "diff": true,
+        "name": "INPUT K10",
+        "x": 110,
+        "y": 1960,
+        "wires": [
+            [
+                "91fa3f4a3dea2e01"
+            ]
+        ]
+    },
+    {
+        "id": "85f1f14e2ae364c2",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K11",
+        "diff": true,
+        "name": "INPUT K11",
+        "x": 100,
+        "y": 2020,
+        "wires": [
+            [
+                "a9a661671fcf0d65"
+            ]
+        ]
+    },
+    {
+        "id": "90dfd67530c1d4ef",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K12",
+        "diff": true,
+        "name": "INPUT K12",
+        "x": 110,
+        "y": 2080,
+        "wires": [
+            [
+                "150950f1b9347f3c"
+            ]
+        ]
+    },
+    {
+        "id": "643f38b3247bd9a7",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K13",
+        "diff": true,
+        "name": "INPUT K13",
+        "x": 110,
+        "y": 2140,
+        "wires": [
+            [
+                "3b899614e59cf0b0"
+            ]
+        ]
+    },
+    {
+        "id": "c4d8dc977c0d5aff",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K14",
+        "diff": true,
+        "name": "INPUT K14",
+        "x": 110,
+        "y": 2200,
+        "wires": [
+            [
+                "8a7c5a5a6c4774fd"
+            ]
+        ]
+    },
+    {
+        "id": "1dda3aa6ee9c02ca",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K15",
+        "diff": true,
+        "name": "INPUT K15",
+        "x": 110,
+        "y": 2260,
+        "wires": [
+            [
+                "5860a8de5836aa7e"
+            ]
+        ]
+    },
+    {
+        "id": "6cdcdd6480adf50e",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K16",
+        "diff": true,
+        "name": "INPUT K16",
+        "x": 110,
+        "y": 2320,
+        "wires": [
+            [
+                "6c32c36e0a48cae5"
+            ]
+        ]
+    },
+    {
+        "id": "4fd99a0c68bc5a7e",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K17",
+        "diff": true,
+        "name": "INPUT K17",
+        "x": 110,
+        "y": 2380,
+        "wires": [
+            [
+                "ca1363fafe6da264"
+            ]
+        ]
+    },
+    {
+        "id": "118ec3ec0f0cfcae",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K18",
+        "diff": true,
+        "name": "INPUT K18",
+        "x": 110,
+        "y": 2440,
+        "wires": [
+            [
+                "c110badb80f6405e"
+            ]
+        ]
+    },
+    {
+        "id": "3ff6fdf951c9ceb9",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K19",
+        "diff": true,
+        "name": "INPUT K19",
+        "x": 110,
+        "y": 2500,
+        "wires": [
+            [
+                "cba46c7877befbc7"
+            ]
+        ]
+    },
+    {
+        "id": "fc4e15b6993c188c",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K20",
+        "diff": true,
+        "name": "INPUT K20",
+        "x": 110,
+        "y": 2560,
+        "wires": [
+            [
+                "5bd061b264262299"
+            ]
+        ]
+    },
+    {
+        "id": "b73d9e36290f5be0",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K21",
+        "diff": true,
+        "name": "INPUT K21",
+        "x": 110,
+        "y": 2620,
+        "wires": [
+            [
+                "a6c01acccfb00486"
+            ]
+        ]
+    },
+    {
+        "id": "e39f55a4e49e2760",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K22",
+        "diff": true,
+        "name": "INPUT K22",
+        "x": 110,
+        "y": 2680,
+        "wires": [
+            [
+                "694d6fe8f125a46d"
+            ]
+        ]
+    },
+    {
+        "id": "b21fe92e77a4c7a6",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "INPUT K23",
+        "diff": true,
+        "name": "INPUT K23",
+        "x": 110,
+        "y": 2740,
+        "wires": [
+            [
+                "c8adde7ea27ebddb"
+            ]
+        ]
+    },
+    {
+        "id": "d498f5946efb739a",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Mode Monitorwall Screens 17-18",
+        "diff": true,
+        "name": "",
+        "x": 170,
+        "y": 780,
+        "wires": [
+            [
+                "b7b622e018fc738f"
+            ]
+        ]
+    },
+    {
+        "id": "8cc750177713201d",
+        "type": "s7 in",
+        "z": "8e9e8e2c30ace78f",
+        "endpoint": "524c229cee1af312",
+        "mode": "single",
+        "variable": "Monitorwall_17_18_Status",
+        "diff": true,
+        "name": "",
+        "x": 150,
+        "y": 1140,
+        "wires": [
+            [
+                "265d07d4d12b2332"
+            ]
+        ]
+    },
+    {
+        "id": "ad0f690aa1922cef",
+        "type": "ui-text",
+        "z": "8e9e8e2c30ace78f",
+        "group": "a99b3ac5b08b33ac",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "name": "Monitor Wall Delay",
+        "label": "Monitor Wall Delay :",
+        "format": "{{msg.payload}}",
+        "layout": "row-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 590,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "a5e5498aa4f75043",
+        "type": "ui-text",
+        "z": "8e9e8e2c30ace78f",
+        "group": "884871fd57074904",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "Videoset_01 STATUS",
+        "label": "Videoset_01 : ",
+        "format": "{{msg.payload}}",
+        "layout": "row-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 600,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "1cac3a4f1b9d4041",
+        "type": "ui-text",
+        "z": "8e9e8e2c30ace78f",
+        "group": "884871fd57074904",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "Videoset_02 STATUS",
+        "label": "Videoset_02 : ",
+        "format": "{{msg.payload}}",
+        "layout": "row-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 600,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "3225521e8edb328a",
+        "type": "ui-text",
+        "z": "8e9e8e2c30ace78f",
+        "group": "884871fd57074904",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "Videoset_03 STATUS",
+        "label": "Videoset_03 : ",
+        "format": "{{msg.payload}}",
+        "layout": "row-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 600,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "d656889f70ef7f78",
+        "type": "ui-text",
+        "z": "8e9e8e2c30ace78f",
+        "group": "884871fd57074904",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "Videoset_04 STATUS",
+        "label": "Videoset_04 : ",
+        "format": "{{msg.payload}}",
+        "layout": "row-center",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 600,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "dc90610647a05f20",
+        "type": "ui-audio",
+        "z": "8e9e8e2c30ace78f",
+        "group": "070860d149ae17a4",
+        "ui": "",
+        "name": "PIT IN",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "mode": "src",
+        "voice": "",
+        "src": "",
+        "autoplay": "on",
+        "loop": "off",
+        "muted": "off",
+        "className": "",
+        "x": 550,
+        "y": 1320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6e754a7bc671d3cd",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 1-4 Power On",
+        "group": "a99b3ac5b08b33ac",
+        "order": 1,
+        "width": "3",
+        "height": "1",
+        "label": "Monitor 1-4 Power On",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 600,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "0ec4f85818d96b7f",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 5-8 Power On",
+        "group": "a99b3ac5b08b33ac",
+        "order": 2,
+        "width": "3",
+        "height": "1",
+        "label": "Monitor 5-8 Power On",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 600,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "854cee8c6ca011ca",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 9-12 Power On",
+        "group": "a99b3ac5b08b33ac",
+        "order": 3,
+        "width": "3",
+        "height": "1",
+        "label": "Monitor 9-12 Power On",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 610,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "c33c491d0a259f86",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 13-16 Power On",
+        "group": "a99b3ac5b08b33ac",
+        "order": 4,
+        "width": "3",
+        "height": "1",
+        "label": "Monitor 13-16 Power On",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 610,
+        "y": 1080,
+        "wires": []
+    },
+    {
+        "id": "ec00db22f607354b",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Siren System Pit Lane",
+        "group": "070860d149ae17a4",
+        "order": 2,
+        "width": 12,
+        "height": "1",
+        "label": "Siren System Pit Lane",
+        "labelPlacement": "right",
+        "labelAlignment": "center",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "square",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 600,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "5928a8fde9453daf",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 5-8 Auto",
+        "group": "cd6f9b2a747825ea",
+        "order": 3,
+        "width": 2,
+        "height": "1",
+        "label": "Monitor 5-8 Auto",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 580,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "97e9c98b9820eb67",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 9-12 Auto",
+        "group": "cd6f9b2a747825ea",
+        "order": 4,
+        "width": 2,
+        "height": "1",
+        "label": "Monitor 9-12 Auto",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 590,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "858266b38da8e108",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 13-16 Auto",
+        "group": "cd6f9b2a747825ea",
+        "order": 5,
+        "width": 2,
+        "height": "1",
+        "label": "Monitor 13-16 Auto",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 590,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "4ab10c16bb88c546",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K1",
+        "group": "acd285f360881914",
+        "order": 1,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K1",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1420,
+        "wires": []
+    },
+    {
+        "id": "b3d1e709033f5ab2",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K2",
+        "group": "acd285f360881914",
+        "order": 2,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K2",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1480,
+        "wires": []
+    },
+    {
+        "id": "3a136ee0e57434bb",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K3",
+        "group": "acd285f360881914",
+        "order": 3,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K3",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1540,
+        "wires": []
+    },
+    {
+        "id": "f163f91a91f3d62d",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K4",
+        "group": "acd285f360881914",
+        "order": 4,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K4",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1600,
+        "wires": []
+    },
+    {
+        "id": "e10df7f47fb42391",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K5",
+        "group": "acd285f360881914",
+        "order": 5,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K5",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1660,
+        "wires": []
+    },
+    {
+        "id": "d01a3281171edbec",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K6",
+        "group": "acd285f360881914",
+        "order": 6,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K6",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1720,
+        "wires": []
+    },
+    {
+        "id": "3b6d3e1311bff77e",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K7",
+        "group": "acd285f360881914",
+        "order": 7,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K7",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1780,
+        "wires": []
+    },
+    {
+        "id": "1ef24705b187c393",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K8",
+        "group": "acd285f360881914",
+        "order": 8,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K8",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1840,
+        "wires": []
+    },
+    {
+        "id": "edbddea7c52571a0",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K9",
+        "group": "acd285f360881914",
+        "order": 9,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K9",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 560,
+        "y": 1900,
+        "wires": []
+    },
+    {
+        "id": "91fa3f4a3dea2e01",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K10",
+        "group": "acd285f360881914",
+        "order": 10,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K10",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 1960,
+        "wires": []
+    },
+    {
+        "id": "a9a661671fcf0d65",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K11",
+        "group": "acd285f360881914",
+        "order": 11,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K11",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2020,
+        "wires": []
+    },
+    {
+        "id": "150950f1b9347f3c",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K12",
+        "group": "acd285f360881914",
+        "order": 12,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K12",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2080,
+        "wires": []
+    },
+    {
+        "id": "3b899614e59cf0b0",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K13",
+        "group": "acd285f360881914",
+        "order": 13,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K13",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2140,
+        "wires": []
+    },
+    {
+        "id": "8a7c5a5a6c4774fd",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K14",
+        "group": "acd285f360881914",
+        "order": 14,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K14",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2200,
+        "wires": []
+    },
+    {
+        "id": "5860a8de5836aa7e",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K15",
+        "group": "acd285f360881914",
+        "order": 15,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K15",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2260,
+        "wires": []
+    },
+    {
+        "id": "6c32c36e0a48cae5",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K16",
+        "group": "acd285f360881914",
+        "order": 16,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K16",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2320,
+        "wires": []
+    },
+    {
+        "id": "ca1363fafe6da264",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K17",
+        "group": "acd285f360881914",
+        "order": 17,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K17",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2380,
+        "wires": []
+    },
+    {
+        "id": "c110badb80f6405e",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K18",
+        "group": "acd285f360881914",
+        "order": 18,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K18",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2440,
+        "wires": []
+    },
+    {
+        "id": "cba46c7877befbc7",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K19",
+        "group": "acd285f360881914",
+        "order": 19,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K19",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2500,
+        "wires": []
+    },
+    {
+        "id": "5bd061b264262299",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K20",
+        "group": "acd285f360881914",
+        "order": 22,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K20",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2560,
+        "wires": []
+    },
+    {
+        "id": "a6c01acccfb00486",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K21",
+        "group": "acd285f360881914",
+        "order": 20,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K21",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2620,
+        "wires": []
+    },
+    {
+        "id": "694d6fe8f125a46d",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K22",
+        "group": "acd285f360881914",
+        "order": 21,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K22",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2680,
+        "wires": []
+    },
+    {
+        "id": "c8adde7ea27ebddb",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "INPUT K23",
+        "group": "acd285f360881914",
+        "order": 23,
+        "width": 2,
+        "height": "1",
+        "label": "INPUT K23",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 570,
+        "y": 2740,
+        "wires": []
+    },
+    {
+        "id": "a0321a3f7f3ac0c6",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 1-4 Auto",
+        "group": "cd6f9b2a747825ea",
+        "order": 2,
+        "width": 2,
+        "height": "1",
+        "label": "Monitor 1-4 Auto",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 580,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "b7b622e018fc738f",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 17-18 Auto",
+        "group": "cd6f9b2a747825ea",
+        "order": 6,
+        "width": 2,
+        "height": "1",
+        "label": "Monitor 17-18 Auto",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 590,
+        "y": 780,
+        "wires": []
+    },
+    {
+        "id": "265d07d4d12b2332",
+        "type": "ui-led",
+        "z": "8e9e8e2c30ace78f",
+        "name": "Monitor 17-18 Power On",
+        "group": "a99b3ac5b08b33ac",
+        "order": 5,
+        "width": "3",
+        "height": "1",
+        "label": "Monitor 17-18 Power On",
+        "labelPlacement": "right",
+        "labelAlignment": "flex-start",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 610,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "2903555b57eb210b",
+        "type": "mqtt in",
+        "z": "def83344762a1961",
+        "name": "",
+        "topic": "stadium/mdb/main_breaker",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "7810b9474eab36c4",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 230,
+        "y": 260,
+        "wires": [
+            [
+                "69d9aa13cbb88fe5",
+                "9314c6383cd7f395"
+            ]
+        ]
+    },
+    {
+        "id": "0bb0d598e1fe4c1a",
+        "type": "debug",
+        "z": "def83344762a1961",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "69d9aa13cbb88fe5",
+        "type": "debug",
+        "z": "def83344762a1961",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 520,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "9314c6383cd7f395",
+        "type": "ui-led",
+        "z": "def83344762a1961",
+        "name": "1",
+        "group": "33aec0abb9a15e40",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "states": [
+            {
+                "value": "false",
+                "valueType": "bool",
+                "color": "#ff0000"
+            },
+            {
+                "value": "true",
+                "valueType": "bool",
+                "color": "#00ff00"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showBorder": true,
+        "showGlow": true,
+        "x": 510,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "03d8ca7dccc88ade",
+        "type": "aedes broker",
+        "z": "def83344762a1961",
+        "name": "",
+        "mqtt_port": 1883,
+        "mqtt_ws_bind": "port",
+        "mqtt_ws_port": "",
+        "mqtt_ws_path": "",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "persistence_bind": "memory",
+        "dburl": "",
+        "persist_to_file": false,
+        "usetls": false,
+        "x": 210,
+        "y": 140,
+        "wires": [
+            [
+                "0bb0d598e1fe4c1a"
+            ],
+            []
+        ]
+    }
+]

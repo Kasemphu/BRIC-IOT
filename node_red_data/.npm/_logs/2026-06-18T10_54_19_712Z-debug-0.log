@@ -1,0 +1,508 @@
+0 verbose cli /usr/local/bin/node /usr/src/node-red/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.9.8
+2 info using node@v20.20.2
+3 silly config load:file:/usr/src/node-red/node_modules/npm/npmrc
+4 silly config load:file:/data/.npmrc
+5 silly config load:file:/usr/src/node-red/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install node-red-contrib-modbus@5.45.2
+8 verbose argv "install" "--no-audit" "--no-update-notifier" "--no-fund" "--save" "--save-prefix" "~" "--omit" "dev" "--engine-strict" "--" "node-red-contrib-modbus@5.45.2"
+9 verbose logfile logs-max:10 dir:/data/.npm/_logs/2026-06-18T10_54_19_712Z-
+10 verbose logfile /data/.npm/_logs/2026-06-18T10_54_19_712Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest node-red-contrib-modbus@5.45.2
+15 silly packumentCache full:https://registry.npmjs.org/node-red-contrib-modbus cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/node-red-contrib-modbus 604ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/node-red-contrib-modbus set size:undefined disposed:false
+18 silly placeDep ROOT node-red-contrib-modbus@5.45.2 OK for: node-red-project@0.0.1 want: 5.45.2
+19 silly fetch manifest bson@~6.9.0
+20 silly packumentCache full:https://registry.npmjs.org/bson cache-miss
+21 silly fetch manifest debug@~4.3.7
+22 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+23 silly fetch manifest jsmodbus@~4.0.10
+24 silly packumentCache full:https://registry.npmjs.org/jsmodbus cache-miss
+25 silly fetch manifest underscore@~1.13.7
+26 silly packumentCache full:https://registry.npmjs.org/underscore cache-miss
+27 silly fetch manifest @xstate/fsm@~2.1.0
+28 silly packumentCache full:https://registry.npmjs.org/@xstate%2ffsm cache-miss
+29 silly fetch manifest line-by-line@~0.1.6
+30 silly packumentCache full:https://registry.npmjs.org/line-by-line cache-miss
+31 silly fetch manifest source-map-support@~0.5.21
+32 silly packumentCache full:https://registry.npmjs.org/source-map-support cache-miss
+33 silly fetch manifest @openp4nr/modbus-serial@https://dl.cloudsmith.io/public/iniationware-gmbh/plus4nodered/npm/openp4nr/modbus-serial/8.4.0/openp4nr-modbus-serial-8.4.0.tgz
+34 silly fetch manifest serialport@~12.0.0
+35 silly packumentCache full:https://registry.npmjs.org/serialport cache-miss
+36 silly fetch manifest @serialport/list@~12.0.0
+37 silly packumentCache full:https://registry.npmjs.org/@serialport%2flist cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/underscore 295ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/underscore set size:undefined disposed:false
+40 http fetch GET 200 https://registry.npmjs.org/debug 311ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/debug set size:undefined disposed:false
+42 http fetch GET 200 https://registry.npmjs.org/source-map-support 359ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/source-map-support set size:undefined disposed:false
+44 http fetch GET 200 https://registry.npmjs.org/bson 426ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/bson set size:undefined disposed:false
+46 http fetch GET 200 https://registry.npmjs.org/line-by-line 434ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/line-by-line set size:undefined disposed:false
+48 http fetch GET 200 https://registry.npmjs.org/serialport 472ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/serialport set size:undefined disposed:false
+50 http fetch GET 200 https://registry.npmjs.org/jsmodbus 488ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/jsmodbus set size:undefined disposed:false
+52 http fetch GET 200 https://registry.npmjs.org/@xstate%2ffsm 619ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/@xstate%2ffsm set size:undefined disposed:false
+54 http fetch GET 200 https://registry.npmjs.org/@serialport%2flist 796ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/@serialport%2flist set size:undefined disposed:false
+56 http fetch GET 200 https://dl.cloudsmith.io/public/iniationware-gmbh/plus4nodered/npm/openp4nr/modbus-serial/8.4.0/openp4nr-modbus-serial-8.4.0.tgz 830ms (cache miss)
+57 silly placeDep ROOT @openp4nr/modbus-serial@8.4.0 OK for: node-red-contrib-modbus@5.45.2 want: https://dl.cloudsmith.io/public/iniationware-gmbh/plus4nodered/npm/openp4nr/modbus-serial/8.4.0/openp4nr-modbus-serial-8.4.0.tgz
+58 silly placeDep ROOT @serialport/list@12.0.0 OK for: node-red-contrib-modbus@5.45.2 want: ~12.0.0
+59 silly placeDep ROOT @xstate/fsm@2.1.0 OK for: node-red-contrib-modbus@5.45.2 want: ~2.1.0
+60 silly placeDep ROOT bson@6.9.1 OK for: node-red-contrib-modbus@5.45.2 want: ~6.9.0
+61 silly placeDep ROOT debug@4.3.7 OK for: node-red-contrib-modbus@5.45.2 want: ~4.3.7
+62 silly placeDep ROOT jsmodbus@4.0.10 OK for: node-red-contrib-modbus@5.45.2 want: ~4.0.10
+63 silly placeDep ROOT line-by-line@0.1.6 OK for: node-red-contrib-modbus@5.45.2 want: ~0.1.6
+64 silly placeDep ROOT serialport@12.0.0 OK for: node-red-contrib-modbus@5.45.2 want: ~12.0.0
+65 silly placeDep ROOT source-map-support@0.5.21 OK for: node-red-contrib-modbus@5.45.2 want: ~0.5.21
+66 silly placeDep ROOT underscore@1.13.8 OK for: node-red-contrib-modbus@5.45.2 want: ~1.13.7
+67 silly fetch manifest debug@^4.1.1
+68 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+69 silly fetch manifest serialport@^10.4.0
+70 silly packumentCache full:https://registry.npmjs.org/serialport cache-miss
+71 silly fetch manifest commander@11.0.0
+72 silly packumentCache full:https://registry.npmjs.org/commander cache-miss
+73 silly fetch manifest @serialport/bindings-cpp@12.0.1
+74 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-cpp cache-miss
+75 silly fetch manifest ms@^2.1.3
+76 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+77 silly fetch manifest crc@3.4.0
+78 silly packumentCache full:https://registry.npmjs.org/crc cache-miss
+79 silly fetch manifest debug@^3.1.0
+80 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+81 silly fetch manifest debug@4.3.4
+82 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+83 silly fetch manifest @serialport/stream@12.0.0
+84 silly packumentCache full:https://registry.npmjs.org/@serialport%2fstream cache-miss
+85 silly fetch manifest @serialport/binding-mock@10.2.2
+86 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbinding-mock cache-miss
+87 silly fetch manifest @serialport/bindings-cpp@12.0.1
+88 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-cpp cache-miss
+89 silly fetch manifest @serialport/parser-ready@12.0.0
+90 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-ready cache-miss
+91 silly fetch manifest @serialport/parser-regex@12.0.0
+92 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-regex cache-miss
+93 silly fetch manifest @serialport/parser-cctalk@12.0.0
+94 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-cctalk cache-miss
+95 silly fetch manifest @serialport/parser-readline@12.0.0
+96 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-readline cache-miss
+97 silly fetch manifest @serialport/parser-delimiter@12.0.0
+98 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-delimiter cache-miss
+99 silly fetch manifest @serialport/parser-byte-length@12.0.0
+100 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-byte-length cache-miss
+101 silly fetch manifest @serialport/parser-spacepacket@12.0.0
+102 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-spacepacket cache-miss
+103 silly fetch manifest @serialport/parser-slip-encoder@12.0.0
+104 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-slip-encoder cache-miss
+105 http cache https://registry.npmjs.org/debug 65ms (cache hit)
+106 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+107 silly fetch manifest @serialport/parser-packet-length@12.0.0
+108 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-packet-length cache-miss
+109 http cache https://registry.npmjs.org/debug 81ms (cache hit)
+110 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+111 silly packumentCache full:https://registry.npmjs.org/debug dispose
+112 silly fetch manifest @serialport/parser-inter-byte-timeout@12.0.0
+113 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-inter-byte-timeout cache-miss
+114 http cache https://registry.npmjs.org/debug 80ms (cache hit)
+115 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:true
+116 silly packumentCache full:https://registry.npmjs.org/debug dispose
+117 silly fetch manifest buffer-from@^1.0.0
+118 silly packumentCache full:https://registry.npmjs.org/buffer-from cache-miss
+119 http cache https://registry.npmjs.org/serialport 96ms (cache hit)
+120 silly packumentCache full:https://registry.npmjs.org/serialport set size:490346 disposed:false
+121 silly fetch manifest source-map@^0.6.0
+122 silly packumentCache full:https://registry.npmjs.org/source-map cache-miss
+123 http fetch GET 200 https://registry.npmjs.org/ms 209ms (cache miss)
+124 silly packumentCache full:https://registry.npmjs.org/ms set size:undefined disposed:false
+125 http fetch GET 200 https://registry.npmjs.org/crc 211ms (cache miss)
+126 silly packumentCache full:https://registry.npmjs.org/crc set size:undefined disposed:false
+127 http fetch GET 200 https://registry.npmjs.org/commander 216ms (cache miss)
+128 silly packumentCache full:https://registry.npmjs.org/commander set size:undefined disposed:false
+129 http fetch GET 200 https://registry.npmjs.org/buffer-from 142ms (cache miss)
+130 silly packumentCache full:https://registry.npmjs.org/buffer-from set size:undefined disposed:false
+131 http fetch GET 200 https://registry.npmjs.org/source-map 210ms (cache miss)
+132 silly packumentCache full:https://registry.npmjs.org/source-map set size:undefined disposed:false
+133 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-slip-encoder 301ms (cache miss)
+134 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-slip-encoder set size:undefined disposed:false
+135 http fetch GET 200 https://registry.npmjs.org/@serialport%2fstream 335ms (cache miss)
+136 silly packumentCache full:https://registry.npmjs.org/@serialport%2fstream set size:undefined disposed:false
+137 http fetch GET 200 https://registry.npmjs.org/@serialport%2fbindings-cpp 337ms (cache miss)
+138 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-cpp set size:undefined disposed:false
+139 http fetch GET 200 https://registry.npmjs.org/@serialport%2fbindings-cpp 358ms (cache miss)
+140 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-cpp set size:undefined disposed:false
+141 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-regex 354ms (cache miss)
+142 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-regex set size:undefined disposed:false
+143 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-packet-length 325ms (cache miss)
+144 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-packet-length set size:undefined disposed:false
+145 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-inter-byte-timeout 321ms (cache miss)
+146 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-inter-byte-timeout set size:undefined disposed:false
+147 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-spacepacket 476ms (cache miss)
+148 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-spacepacket set size:undefined disposed:false
+149 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-readline 483ms (cache miss)
+150 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-readline set size:undefined disposed:false
+151 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-byte-length 485ms (cache miss)
+152 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-byte-length set size:undefined disposed:false
+153 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-cctalk 491ms (cache miss)
+154 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-cctalk set size:undefined disposed:false
+155 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-ready 520ms (cache miss)
+156 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-ready set size:undefined disposed:false
+157 http fetch GET 200 https://registry.npmjs.org/@serialport%2fparser-delimiter 670ms (cache miss)
+158 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-delimiter set size:undefined disposed:false
+159 http fetch GET 200 https://registry.npmjs.org/@serialport%2fbinding-mock 3307ms (cache miss)
+160 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbinding-mock set size:undefined disposed:false
+161 silly placeDep node_modules/@openp4nr/modbus-serial serialport@10.5.0 OK for: @openp4nr/modbus-serial@8.4.0 want: ^10.4.0
+162 silly fetch manifest @serialport/stream@10.5.0
+163 silly packumentCache full:https://registry.npmjs.org/@serialport%2fstream cache-miss
+164 silly fetch manifest @serialport/bindings-cpp@10.8.0
+165 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-cpp cache-miss
+166 silly fetch manifest @serialport/parser-ready@10.5.0
+167 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-ready cache-miss
+168 silly fetch manifest @serialport/parser-regex@10.5.0
+169 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-regex cache-miss
+170 silly fetch manifest @serialport/parser-cctalk@10.5.0
+171 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-cctalk cache-miss
+172 silly fetch manifest @serialport/parser-readline@10.5.0
+173 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-readline cache-miss
+174 silly fetch manifest @serialport/parser-delimiter@10.5.0
+175 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-delimiter cache-miss
+176 silly fetch manifest @serialport/parser-byte-length@10.5.0
+177 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-byte-length cache-miss
+178 silly fetch manifest @serialport/parser-spacepacket@10.5.0
+179 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-spacepacket cache-miss
+180 silly fetch manifest @serialport/parser-slip-encoder@10.5.0
+181 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-slip-encoder cache-miss
+182 silly fetch manifest @serialport/parser-packet-length@10.5.0
+183 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-packet-length cache-miss
+184 silly fetch manifest @serialport/parser-inter-byte-timeout@10.5.0
+185 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-inter-byte-timeout cache-miss
+186 http cache https://registry.npmjs.org/@serialport%2fparser-ready 143ms (cache hit)
+187 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-ready set size:58179 disposed:false
+188 http cache https://registry.npmjs.org/@serialport%2fparser-regex 143ms (cache hit)
+189 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-regex set size:58180 disposed:false
+190 http cache https://registry.npmjs.org/@serialport%2fparser-readline 142ms (cache hit)
+191 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-readline set size:60363 disposed:false
+192 http cache https://registry.npmjs.org/@serialport%2fparser-cctalk 144ms (cache hit)
+193 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-cctalk set size:58687 disposed:false
+194 http cache https://registry.npmjs.org/@serialport%2fparser-delimiter 142ms (cache hit)
+195 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-delimiter set size:58805 disposed:false
+196 http cache https://registry.npmjs.org/@serialport%2fstream 152ms (cache hit)
+197 silly packumentCache full:https://registry.npmjs.org/@serialport%2fstream set size:75131 disposed:false
+198 http cache https://registry.npmjs.org/@serialport%2fbindings-cpp 153ms (cache hit)
+199 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-cpp set size:141588 disposed:false
+200 http cache https://registry.npmjs.org/@serialport%2fparser-spacepacket 143ms (cache hit)
+201 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-spacepacket set size:34720 disposed:false
+202 http cache https://registry.npmjs.org/@serialport%2fparser-slip-encoder 143ms (cache hit)
+203 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-slip-encoder set size:61783 disposed:false
+204 http cache https://registry.npmjs.org/@serialport%2fparser-inter-byte-timeout 138ms (cache hit)
+205 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-inter-byte-timeout set size:52699 disposed:false
+206 http cache https://registry.npmjs.org/@serialport%2fparser-byte-length 148ms (cache hit)
+207 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-byte-length set size:59122 disposed:false
+208 http cache https://registry.npmjs.org/@serialport%2fparser-packet-length 146ms (cache hit)
+209 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-packet-length set size:30339 disposed:false
+210 silly placeDep ROOT @serialport/bindings-cpp@12.0.1 OK for: @serialport/list@12.0.0 want: 12.0.1
+211 silly placeDep ROOT commander@11.0.0 OK for: @serialport/list@12.0.0 want: 11.0.0
+212 silly fetch manifest node-addon-api@7.0.0
+213 silly packumentCache full:https://registry.npmjs.org/node-addon-api cache-miss
+214 silly fetch manifest node-gyp-build@4.6.0
+215 silly packumentCache full:https://registry.npmjs.org/node-gyp-build cache-miss
+216 silly fetch manifest @serialport/parser-readline@11.0.0
+217 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-readline cache-hit
+218 silly fetch manifest @serialport/bindings-interface@1.2.2
+219 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-interface cache-miss
+220 http fetch GET 200 https://registry.npmjs.org/node-gyp-build 114ms (cache miss)
+221 silly packumentCache full:https://registry.npmjs.org/node-gyp-build set size:undefined disposed:false
+222 http fetch GET 200 https://registry.npmjs.org/node-addon-api 128ms (cache miss)
+223 silly packumentCache full:https://registry.npmjs.org/node-addon-api set size:undefined disposed:false
+224 http fetch GET 200 https://registry.npmjs.org/@serialport%2fbindings-interface 132ms (cache miss)
+225 silly packumentCache full:https://registry.npmjs.org/@serialport%2fbindings-interface set size:undefined disposed:false
+226 silly placeDep ROOT @serialport/bindings-interface@1.2.2 OK for: @serialport/bindings-cpp@12.0.1 want: 1.2.2
+227 silly placeDep ROOT @serialport/parser-readline@11.0.0 OK for: @serialport/bindings-cpp@12.0.1 want: 11.0.0
+228 silly placeDep node_modules/@serialport/bindings-cpp debug@4.3.4 OK for: @serialport/bindings-cpp@12.0.1 want: 4.3.4
+229 silly placeDep ROOT node-addon-api@7.0.0 OK for: @serialport/bindings-cpp@12.0.1 want: 7.0.0
+230 silly placeDep ROOT node-gyp-build@4.6.0 OK for: @serialport/bindings-cpp@12.0.1 want: 4.6.0
+231 silly fetch manifest @serialport/parser-delimiter@11.0.0
+232 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-delimiter cache-hit
+233 silly fetch manifest ms@2.1.2
+234 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+235 http cache https://registry.npmjs.org/ms 29ms (cache hit)
+236 silly packumentCache full:https://registry.npmjs.org/ms set size:92208 disposed:false
+237 silly placeDep ROOT @serialport/parser-delimiter@11.0.0 OK for: @serialport/parser-readline@11.0.0 want: 11.0.0
+238 silly placeDep ROOT ms@2.1.3 OK for: debug@4.3.7 want: ^2.1.3
+239 silly placeDep ROOT crc@3.4.0 OK for: jsmodbus@4.0.10 want: 3.4.0
+240 silly placeDep node_modules/jsmodbus debug@3.2.7 OK for: jsmodbus@4.0.10 want: ^3.1.0
+241 silly placeDep ROOT @serialport/binding-mock@10.2.2 OK for: serialport@12.0.0 want: 10.2.2
+242 silly placeDep ROOT @serialport/parser-byte-length@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+243 silly placeDep ROOT @serialport/parser-cctalk@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+244 silly placeDep node_modules/serialport @serialport/parser-delimiter@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+245 silly placeDep ROOT @serialport/parser-inter-byte-timeout@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+246 silly placeDep ROOT @serialport/parser-packet-length@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+247 silly placeDep node_modules/serialport @serialport/parser-readline@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+248 silly placeDep ROOT @serialport/parser-ready@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+249 silly placeDep ROOT @serialport/parser-regex@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+250 silly placeDep ROOT @serialport/parser-slip-encoder@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+251 silly placeDep ROOT @serialport/parser-spacepacket@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+252 silly placeDep ROOT @serialport/stream@12.0.0 OK for: serialport@12.0.0 want: 12.0.0
+253 silly placeDep node_modules/serialport debug@4.3.4 OK for: serialport@12.0.0 want: 4.3.4
+254 silly placeDep node_modules/@serialport/stream debug@4.3.4 OK for: @serialport/stream@12.0.0 want: 4.3.4
+255 silly placeDep ROOT buffer-from@1.1.2 OK for: source-map-support@0.5.21 want: ^1.0.0
+256 silly placeDep ROOT source-map@0.6.1 OK for: source-map-support@0.5.21 want: ^0.6.0
+257 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/bindings-cpp@10.8.0 OK for: serialport@10.5.0 want: 10.8.0
+258 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-byte-length@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+259 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-cctalk@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+260 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-delimiter@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+261 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-inter-byte-timeout@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+262 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-packet-length@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+263 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-readline@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+264 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-ready@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+265 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-regex@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+266 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-slip-encoder@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+267 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/parser-spacepacket@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+268 silly placeDep node_modules/@openp4nr/modbus-serial @serialport/stream@10.5.0 OK for: serialport@10.5.0 want: 10.5.0
+269 silly fetch manifest node-addon-api@^5.0.0
+270 silly packumentCache full:https://registry.npmjs.org/node-addon-api cache-miss
+271 silly fetch manifest @serialport/parser-readline@^10.2.1
+272 silly packumentCache full:https://registry.npmjs.org/@serialport%2fparser-readline cache-hit
+273 http cache https://registry.npmjs.org/node-addon-api 54ms (cache hit)
+274 silly packumentCache full:https://registry.npmjs.org/node-addon-api set size:356526 disposed:false
+275 silly placeDep node_modules/@openp4nr/modbus-serial node-addon-api@5.1.0 OK for: @serialport/bindings-cpp@10.8.0 want: ^5.0.0
+276 silly placeDep node_modules/@serialport/bindings-cpp ms@2.1.2 OK for: debug@4.3.4 want: 2.1.2
+277 silly placeDep node_modules/@serialport/stream ms@2.1.2 OK for: debug@4.3.4 want: 2.1.2
+278 silly placeDep node_modules/serialport ms@2.1.2 OK for: debug@4.3.4 want: 2.1.2
+279 silly reify moves {}
+280 http cache source-map@https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz 0ms (cache hit)
+281 http cache buffer-from@https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz 0ms (cache hit)
+282 http cache @serialport/parser-spacepacket@https://registry.npmjs.org/@serialport/parser-spacepacket/-/parser-spacepacket-12.0.0.tgz 0ms (cache hit)
+283 http cache @serialport/stream@https://registry.npmjs.org/@serialport/stream/-/stream-12.0.0.tgz 0ms (cache hit)
+284 http cache @serialport/parser-slip-encoder@https://registry.npmjs.org/@serialport/parser-slip-encoder/-/parser-slip-encoder-12.0.0.tgz 0ms (cache hit)
+285 http cache @serialport/parser-regex@https://registry.npmjs.org/@serialport/parser-regex/-/parser-regex-12.0.0.tgz 0ms (cache hit)
+286 http cache @serialport/parser-ready@https://registry.npmjs.org/@serialport/parser-ready/-/parser-ready-12.0.0.tgz 0ms (cache hit)
+287 http cache @serialport/parser-packet-length@https://registry.npmjs.org/@serialport/parser-packet-length/-/parser-packet-length-12.0.0.tgz 0ms (cache hit)
+288 http cache @serialport/parser-inter-byte-timeout@https://registry.npmjs.org/@serialport/parser-inter-byte-timeout/-/parser-inter-byte-timeout-12.0.0.tgz 0ms (cache hit)
+289 http cache @serialport/parser-cctalk@https://registry.npmjs.org/@serialport/parser-cctalk/-/parser-cctalk-12.0.0.tgz 0ms (cache hit)
+290 http cache crc@https://registry.npmjs.org/crc/-/crc-3.4.0.tgz 0ms (cache hit)
+291 http cache @serialport/parser-byte-length@https://registry.npmjs.org/@serialport/parser-byte-length/-/parser-byte-length-12.0.0.tgz 0ms (cache hit)
+292 http cache node-gyp-build@https://registry.npmjs.org/node-gyp-build/-/node-gyp-build-4.6.0.tgz 0ms (cache hit)
+293 http cache @serialport/parser-delimiter@https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-11.0.0.tgz 0ms (cache hit)
+294 http cache @serialport/binding-mock@https://registry.npmjs.org/@serialport/binding-mock/-/binding-mock-10.2.2.tgz 0ms (cache hit)
+295 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+296 http cache node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.0.0.tgz 0ms (cache hit)
+297 http cache @serialport/parser-readline@https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-11.0.0.tgz 0ms (cache hit)
+298 http cache serialport@https://registry.npmjs.org/serialport/-/serialport-12.0.0.tgz 0ms (cache hit)
+299 http cache commander@https://registry.npmjs.org/commander/-/commander-11.0.0.tgz 0ms (cache hit)
+300 http cache @serialport/bindings-interface@https://registry.npmjs.org/@serialport/bindings-interface/-/bindings-interface-1.2.2.tgz 0ms (cache hit)
+301 http cache underscore@https://registry.npmjs.org/underscore/-/underscore-1.13.8.tgz 0ms (cache hit)
+302 http cache source-map-support@https://registry.npmjs.org/source-map-support/-/source-map-support-0.5.21.tgz 0ms (cache hit)
+303 http cache @serialport/bindings-cpp@https://registry.npmjs.org/@serialport/bindings-cpp/-/bindings-cpp-12.0.1.tgz 0ms (cache hit)
+304 http cache line-by-line@https://registry.npmjs.org/line-by-line/-/line-by-line-0.1.6.tgz 0ms (cache hit)
+305 http cache jsmodbus@https://registry.npmjs.org/jsmodbus/-/jsmodbus-4.0.10.tgz 0ms (cache hit)
+306 http cache debug@https://registry.npmjs.org/debug/-/debug-4.3.7.tgz 0ms (cache hit)
+307 http cache bson@https://registry.npmjs.org/bson/-/bson-6.9.1.tgz 0ms (cache hit)
+308 http cache node-red-contrib-modbus@https://registry.npmjs.org/node-red-contrib-modbus/-/node-red-contrib-modbus-5.45.2.tgz 0ms (cache hit)
+309 http cache @serialport/list@https://registry.npmjs.org/@serialport/list/-/list-12.0.0.tgz 0ms (cache hit)
+310 http cache @openp4nr/modbus-serial@https://dl.cloudsmith.io/public/iniationware-gmbh/plus4nodered/npm/openp4nr/modbus-serial/8.4.0/openp4nr-modbus-serial-8.4.0.tgz 0ms (cache hit)
+311 http cache @xstate/fsm@https://registry.npmjs.org/@xstate/fsm/-/fsm-2.1.0.tgz 0ms (cache hit)
+312 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 0ms (cache hit)
+313 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 0ms (cache hit)
+314 http cache debug@https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 0ms (cache hit)
+315 http cache debug@https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 0ms (cache hit)
+316 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 0ms (cache hit)
+317 http cache debug@https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 0ms (cache hit)
+318 http cache @serialport/parser-delimiter@https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-12.0.0.tgz 1ms (cache hit)
+319 http cache @serialport/parser-readline@https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-12.0.0.tgz 0ms (cache hit)
+320 http cache debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz 0ms (cache hit)
+321 http cache node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-5.1.0.tgz 0ms (cache hit)
+322 http cache @serialport/parser-slip-encoder@https://registry.npmjs.org/@serialport/parser-slip-encoder/-/parser-slip-encoder-10.5.0.tgz 0ms (cache hit)
+323 http cache @serialport/parser-spacepacket@https://registry.npmjs.org/@serialport/parser-spacepacket/-/parser-spacepacket-10.5.0.tgz 0ms (cache hit)
+324 http cache @serialport/parser-readline@https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-10.5.0.tgz 0ms (cache hit)
+325 http cache @serialport/stream@https://registry.npmjs.org/@serialport/stream/-/stream-10.5.0.tgz 0ms (cache hit)
+326 http cache @serialport/parser-byte-length@https://registry.npmjs.org/@serialport/parser-byte-length/-/parser-byte-length-10.5.0.tgz 0ms (cache hit)
+327 http cache @serialport/parser-inter-byte-timeout@https://registry.npmjs.org/@serialport/parser-inter-byte-timeout/-/parser-inter-byte-timeout-10.5.0.tgz 0ms (cache hit)
+328 http cache @serialport/parser-regex@https://registry.npmjs.org/@serialport/parser-regex/-/parser-regex-10.5.0.tgz 0ms (cache hit)
+329 http cache @serialport/parser-ready@https://registry.npmjs.org/@serialport/parser-ready/-/parser-ready-10.5.0.tgz 0ms (cache hit)
+330 http cache @serialport/parser-packet-length@https://registry.npmjs.org/@serialport/parser-packet-length/-/parser-packet-length-10.5.0.tgz 0ms (cache hit)
+331 http cache @serialport/parser-delimiter@https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-10.5.0.tgz 0ms (cache hit)
+332 http cache serialport@https://registry.npmjs.org/serialport/-/serialport-10.5.0.tgz 0ms (cache hit)
+333 silly tarball no local data for @serialport/parser-spacepacket@https://registry.npmjs.org/@serialport/parser-spacepacket/-/parser-spacepacket-12.0.0.tgz. Extracting by manifest.
+334 silly tarball no local data for @serialport/stream@https://registry.npmjs.org/@serialport/stream/-/stream-12.0.0.tgz. Extracting by manifest.
+335 silly tarball no local data for @serialport/parser-slip-encoder@https://registry.npmjs.org/@serialport/parser-slip-encoder/-/parser-slip-encoder-12.0.0.tgz. Extracting by manifest.
+336 silly tarball no local data for source-map@https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz. Extracting by manifest.
+337 silly tarball no local data for buffer-from@https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz. Extracting by manifest.
+338 silly tarball no local data for @serialport/parser-regex@https://registry.npmjs.org/@serialport/parser-regex/-/parser-regex-12.0.0.tgz. Extracting by manifest.
+339 http cache @serialport/bindings-cpp@https://registry.npmjs.org/@serialport/bindings-cpp/-/bindings-cpp-10.8.0.tgz 0ms (cache hit)
+340 silly tarball no local data for @serialport/parser-packet-length@https://registry.npmjs.org/@serialport/parser-packet-length/-/parser-packet-length-12.0.0.tgz. Extracting by manifest.
+341 silly tarball no local data for @serialport/parser-inter-byte-timeout@https://registry.npmjs.org/@serialport/parser-inter-byte-timeout/-/parser-inter-byte-timeout-12.0.0.tgz. Extracting by manifest.
+342 silly tarball no local data for @serialport/parser-cctalk@https://registry.npmjs.org/@serialport/parser-cctalk/-/parser-cctalk-12.0.0.tgz. Extracting by manifest.
+343 silly tarball no local data for crc@https://registry.npmjs.org/crc/-/crc-3.4.0.tgz. Extracting by manifest.
+344 silly tarball no local data for @serialport/parser-byte-length@https://registry.npmjs.org/@serialport/parser-byte-length/-/parser-byte-length-12.0.0.tgz. Extracting by manifest.
+345 silly tarball no local data for @serialport/parser-ready@https://registry.npmjs.org/@serialport/parser-ready/-/parser-ready-12.0.0.tgz. Extracting by manifest.
+346 silly tarball no local data for @serialport/parser-delimiter@https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-11.0.0.tgz. Extracting by manifest.
+347 silly tarball no local data for node-gyp-build@https://registry.npmjs.org/node-gyp-build/-/node-gyp-build-4.6.0.tgz. Extracting by manifest.
+348 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+349 silly tarball no local data for node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.0.0.tgz. Extracting by manifest.
+350 silly tarball no local data for @serialport/parser-readline@https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-11.0.0.tgz. Extracting by manifest.
+351 silly tarball no local data for serialport@https://registry.npmjs.org/serialport/-/serialport-12.0.0.tgz. Extracting by manifest.
+352 http cache @serialport/parser-cctalk@https://registry.npmjs.org/@serialport/parser-cctalk/-/parser-cctalk-10.5.0.tgz 0ms (cache hit)
+353 silly tarball no local data for @serialport/binding-mock@https://registry.npmjs.org/@serialport/binding-mock/-/binding-mock-10.2.2.tgz. Extracting by manifest.
+354 silly tarball no local data for commander@https://registry.npmjs.org/commander/-/commander-11.0.0.tgz. Extracting by manifest.
+355 silly tarball no local data for underscore@https://registry.npmjs.org/underscore/-/underscore-1.13.8.tgz. Extracting by manifest.
+356 silly tarball no local data for source-map-support@https://registry.npmjs.org/source-map-support/-/source-map-support-0.5.21.tgz. Extracting by manifest.
+357 silly tarball no local data for @serialport/bindings-cpp@https://registry.npmjs.org/@serialport/bindings-cpp/-/bindings-cpp-12.0.1.tgz. Extracting by manifest.
+358 silly tarball no local data for line-by-line@https://registry.npmjs.org/line-by-line/-/line-by-line-0.1.6.tgz. Extracting by manifest.
+359 silly tarball no local data for jsmodbus@https://registry.npmjs.org/jsmodbus/-/jsmodbus-4.0.10.tgz. Extracting by manifest.
+360 silly tarball no local data for bson@https://registry.npmjs.org/bson/-/bson-6.9.1.tgz. Extracting by manifest.
+361 silly tarball no local data for node-red-contrib-modbus@https://registry.npmjs.org/node-red-contrib-modbus/-/node-red-contrib-modbus-5.45.2.tgz. Extracting by manifest.
+362 silly tarball no local data for @serialport/bindings-interface@https://registry.npmjs.org/@serialport/bindings-interface/-/bindings-interface-1.2.2.tgz. Extracting by manifest.
+363 silly tarball no local data for @serialport/list@https://registry.npmjs.org/@serialport/list/-/list-12.0.0.tgz. Extracting by manifest.
+364 silly tarball no local data for @xstate/fsm@https://registry.npmjs.org/@xstate/fsm/-/fsm-2.1.0.tgz. Extracting by manifest.
+365 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.2.tgz. Extracting by manifest.
+366 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.2.tgz. Extracting by manifest.
+367 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.3.7.tgz. Extracting by manifest.
+368 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.3.4.tgz. Extracting by manifest.
+369 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.3.4.tgz. Extracting by manifest.
+370 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.2.tgz. Extracting by manifest.
+371 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.3.4.tgz. Extracting by manifest.
+372 silly tarball no local data for @serialport/parser-readline@https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-12.0.0.tgz. Extracting by manifest.
+373 silly tarball no local data for @serialport/parser-delimiter@https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-12.0.0.tgz. Extracting by manifest.
+374 silly tarball no local data for node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-5.1.0.tgz. Extracting by manifest.
+375 silly tarball no local data for @serialport/parser-slip-encoder@https://registry.npmjs.org/@serialport/parser-slip-encoder/-/parser-slip-encoder-10.5.0.tgz. Extracting by manifest.
+376 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-3.2.7.tgz. Extracting by manifest.
+377 silly tarball no local data for @serialport/parser-spacepacket@https://registry.npmjs.org/@serialport/parser-spacepacket/-/parser-spacepacket-10.5.0.tgz. Extracting by manifest.
+378 silly tarball no local data for @serialport/stream@https://registry.npmjs.org/@serialport/stream/-/stream-10.5.0.tgz. Extracting by manifest.
+379 silly tarball no local data for @serialport/parser-readline@https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-10.5.0.tgz. Extracting by manifest.
+380 silly tarball no local data for @serialport/parser-byte-length@https://registry.npmjs.org/@serialport/parser-byte-length/-/parser-byte-length-10.5.0.tgz. Extracting by manifest.
+381 silly tarball no local data for @serialport/parser-regex@https://registry.npmjs.org/@serialport/parser-regex/-/parser-regex-10.5.0.tgz. Extracting by manifest.
+382 silly tarball no local data for @serialport/parser-inter-byte-timeout@https://registry.npmjs.org/@serialport/parser-inter-byte-timeout/-/parser-inter-byte-timeout-10.5.0.tgz. Extracting by manifest.
+383 silly tarball no local data for @serialport/parser-ready@https://registry.npmjs.org/@serialport/parser-ready/-/parser-ready-10.5.0.tgz. Extracting by manifest.
+384 silly tarball no local data for @serialport/parser-packet-length@https://registry.npmjs.org/@serialport/parser-packet-length/-/parser-packet-length-10.5.0.tgz. Extracting by manifest.
+385 silly tarball no local data for @serialport/parser-delimiter@https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-10.5.0.tgz. Extracting by manifest.
+386 silly tarball no local data for serialport@https://registry.npmjs.org/serialport/-/serialport-10.5.0.tgz. Extracting by manifest.
+387 silly tarball no local data for @serialport/bindings-cpp@https://registry.npmjs.org/@serialport/bindings-cpp/-/bindings-cpp-10.8.0.tgz. Extracting by manifest.
+388 silly tarball no local data for @serialport/parser-cctalk@https://registry.npmjs.org/@serialport/parser-cctalk/-/parser-cctalk-10.5.0.tgz. Extracting by manifest.
+389 http fetch GET 200 https://registry.npmjs.org/node-gyp-build/-/node-gyp-build-4.6.0.tgz 410ms (cache miss)
+390 http fetch GET 200 https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz 446ms (cache miss)
+391 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 478ms (cache miss)
+392 http fetch GET 200 https://registry.npmjs.org/serialport/-/serialport-12.0.0.tgz 903ms (cache miss)
+393 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-byte-length/-/parser-byte-length-12.0.0.tgz 1099ms (cache miss)
+394 http fetch GET 200 https://registry.npmjs.org/@serialport/stream/-/stream-12.0.0.tgz 1115ms (cache miss)
+395 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-inter-byte-timeout/-/parser-inter-byte-timeout-12.0.0.tgz 1201ms (cache miss)
+396 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-cctalk/-/parser-cctalk-12.0.0.tgz 1203ms (cache miss)
+397 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-regex/-/parser-regex-12.0.0.tgz 1239ms (cache miss)
+398 http fetch GET 200 https://registry.npmjs.org/source-map-support/-/source-map-support-0.5.21.tgz 1244ms (cache miss)
+399 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-packet-length/-/parser-packet-length-12.0.0.tgz 1299ms (cache miss)
+400 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-spacepacket/-/parser-spacepacket-12.0.0.tgz 1315ms (cache miss)
+401 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 1303ms (cache miss)
+402 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-slip-encoder/-/parser-slip-encoder-12.0.0.tgz 1361ms (cache miss)
+403 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-11.0.0.tgz 1363ms (cache miss)
+404 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 1364ms (cache miss)
+405 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-11.0.0.tgz 1388ms (cache miss)
+406 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 1446ms (cache miss)
+407 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.2.tgz 1444ms (cache miss)
+408 http fetch GET 200 https://registry.npmjs.org/@serialport/list/-/list-12.0.0.tgz 1456ms (cache miss)
+409 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-12.0.0.tgz 1453ms (cache miss)
+410 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-12.0.0.tgz 1463ms (cache miss)
+411 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-readline/-/parser-readline-10.5.0.tgz 1462ms (cache miss)
+412 http fetch GET 200 https://registry.npmjs.org/@serialport/bindings-interface/-/bindings-interface-1.2.2.tgz 1506ms (cache miss)
+413 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-ready/-/parser-ready-12.0.0.tgz 1540ms (cache miss)
+414 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-slip-encoder/-/parser-slip-encoder-10.5.0.tgz 1512ms (cache miss)
+415 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-spacepacket/-/parser-spacepacket-10.5.0.tgz 1548ms (cache miss)
+416 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-packet-length/-/parser-packet-length-10.5.0.tgz 1551ms (cache miss)
+417 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-byte-length/-/parser-byte-length-10.5.0.tgz 1567ms (cache miss)
+418 http fetch GET 200 https://registry.npmjs.org/crc/-/crc-3.4.0.tgz 1619ms (cache miss)
+419 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-inter-byte-timeout/-/parser-inter-byte-timeout-10.5.0.tgz 1591ms (cache miss)
+420 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-regex/-/parser-regex-10.5.0.tgz 1594ms (cache miss)
+421 http fetch GET 200 https://registry.npmjs.org/@serialport/binding-mock/-/binding-mock-10.2.2.tgz 1637ms (cache miss)
+422 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-delimiter/-/parser-delimiter-10.5.0.tgz 1612ms (cache miss)
+423 http fetch GET 200 https://registry.npmjs.org/serialport/-/serialport-10.5.0.tgz 1618ms (cache miss)
+424 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-ready/-/parser-ready-10.5.0.tgz 1639ms (cache miss)
+425 http fetch GET 200 https://registry.npmjs.org/@serialport/parser-cctalk/-/parser-cctalk-10.5.0.tgz 1621ms (cache miss)
+426 http fetch GET 200 https://registry.npmjs.org/commander/-/commander-11.0.0.tgz 1685ms (cache miss)
+427 http fetch GET 200 https://registry.npmjs.org/@serialport/stream/-/stream-10.5.0.tgz 1768ms (cache miss)
+428 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 1800ms (cache miss)
+429 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.3.4.tgz 1800ms (cache miss)
+430 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.3.7.tgz 1836ms (cache miss)
+431 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-3.2.7.tgz 1887ms (cache miss)
+432 http fetch GET 200 https://registry.npmjs.org/line-by-line/-/line-by-line-0.1.6.tgz 1904ms (cache miss)
+433 http fetch GET 200 https://registry.npmjs.org/@xstate/fsm/-/fsm-2.1.0.tgz 1966ms (cache miss)
+434 http fetch GET 200 https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.0.0.tgz 1980ms (cache miss)
+435 http fetch GET 200 https://registry.npmjs.org/node-addon-api/-/node-addon-api-5.1.0.tgz 2099ms (cache miss)
+436 http fetch GET 200 https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz 2267ms (cache miss)
+437 http fetch GET 200 https://registry.npmjs.org/@serialport/bindings-cpp/-/bindings-cpp-12.0.1.tgz 3061ms (cache miss)
+438 http fetch GET 200 https://registry.npmjs.org/@serialport/bindings-cpp/-/bindings-cpp-10.8.0.tgz 3141ms (cache miss)
+439 http fetch GET 200 https://registry.npmjs.org/bson/-/bson-6.9.1.tgz 3433ms (cache miss)
+440 http fetch GET 200 https://registry.npmjs.org/jsmodbus/-/jsmodbus-4.0.10.tgz 4500ms (cache miss)
+441 http fetch GET 200 https://registry.npmjs.org/underscore/-/underscore-1.13.8.tgz 6116ms (cache miss)
+442 http fetch GET 200 https://registry.npmjs.org/node-red-contrib-modbus/-/node-red-contrib-modbus-5.45.2.tgz 6440ms (cache miss)
+443 info run @serialport/bindings-cpp@12.0.1 install node_modules/@serialport/bindings-cpp node-gyp-build
+444 info run @serialport/bindings-cpp@10.8.0 install node_modules/@openp4nr/modbus-serial/node_modules/@serialport/bindings-cpp node-gyp-build
+445 info run @serialport/bindings-cpp@12.0.1 install { code: 0, signal: null }
+446 info run @serialport/bindings-cpp@10.8.0 install { code: 0, signal: null }
+447 silly ADD node_modules/source-map
+448 silly ADD node_modules/buffer-from
+449 silly ADD node_modules/@serialport/stream
+450 silly ADD node_modules/@serialport/stream/node_modules/ms
+451 silly ADD node_modules/@serialport/stream/node_modules/debug
+452 silly ADD node_modules/@serialport/parser-spacepacket
+453 silly ADD node_modules/@serialport/parser-slip-encoder
+454 silly ADD node_modules/@serialport/parser-regex
+455 silly ADD node_modules/@serialport/parser-ready
+456 silly ADD node_modules/@serialport/parser-packet-length
+457 silly ADD node_modules/@serialport/parser-inter-byte-timeout
+458 silly ADD node_modules/@serialport/parser-cctalk
+459 silly ADD node_modules/@serialport/parser-byte-length
+460 silly ADD node_modules/@serialport/binding-mock
+461 silly ADD node_modules/crc
+462 silly ADD node_modules/ms
+463 silly ADD node_modules/@serialport/parser-delimiter
+464 silly ADD node_modules/node-gyp-build
+465 silly ADD node_modules/node-addon-api
+466 silly ADD node_modules/@serialport/parser-readline
+467 silly ADD node_modules/@serialport/bindings-interface
+468 silly ADD node_modules/commander
+469 silly ADD node_modules/@serialport/bindings-cpp
+470 silly ADD node_modules/@serialport/bindings-cpp/node_modules/ms
+471 silly ADD node_modules/@serialport/bindings-cpp/node_modules/debug
+472 silly ADD node_modules/underscore
+473 silly ADD node_modules/source-map-support
+474 silly ADD node_modules/serialport
+475 silly ADD node_modules/serialport/node_modules/ms
+476 silly ADD node_modules/serialport/node_modules/debug
+477 silly ADD node_modules/serialport/node_modules/@serialport/parser-readline
+478 silly ADD node_modules/serialport/node_modules/@serialport/parser-delimiter
+479 silly ADD node_modules/line-by-line
+480 silly ADD node_modules/jsmodbus
+481 silly ADD node_modules/jsmodbus/node_modules/debug
+482 silly ADD node_modules/debug
+483 silly ADD node_modules/bson
+484 silly ADD node_modules/@xstate/fsm
+485 silly ADD node_modules/@serialport/list
+486 silly ADD node_modules/@openp4nr/modbus-serial
+487 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/node-addon-api
+488 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/stream
+489 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-spacepacket
+490 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-slip-encoder
+491 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-regex
+492 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-ready
+493 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-readline
+494 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-packet-length
+495 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-inter-byte-timeout
+496 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-delimiter
+497 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-cctalk
+498 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/parser-byte-length
+499 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/@serialport/bindings-cpp
+500 silly ADD node_modules/@openp4nr/modbus-serial/node_modules/serialport
+501 silly ADD node_modules/node-red-contrib-modbus
+502 verbose cwd /data
+503 verbose os Linux 6.6.114.1-microsoft-standard-WSL2
+504 verbose node v20.20.2
+505 verbose npm  v10.9.8
+506 verbose exit 0
+507 info ok

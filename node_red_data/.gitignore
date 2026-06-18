@@ -1,0 +1,10 @@
+# ห้ามเอาโฟลเดอร์ node_modules ขึ้น Git (มันคือปลั๊กอินที่โหลดมา สามารถสั่งโหลดใหม่ได้)
+node_modules/
+
+# ❌ ห้ามเอาไฟล์รหัสผ่านขึ้น Git เด็ดขาด (สำคัญมาก!)
+flows_*_cred.json
+
+# ห้ามเอาไฟล์ข้อมูลภายในและแคชขึ้น Git
+.config.json
+.config.json.backup
+.sessions.json
